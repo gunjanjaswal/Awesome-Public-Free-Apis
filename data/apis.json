@@ -5345,6 +5345,18 @@
           "last_checked": "2025-09-08T16:47:43.517551"
         },
         {
+          "name": "Melega Space Public Read API",
+          "description": "Public beta Web3 endpoint catalogue and platform component status",
+          "url": "https://melega.space/developers",
+          "category": "Cryptocurrency",
+          "auth": "none",
+          "https": true,
+          "cors": "yes",
+          "popularity": 0,
+          "status": "active",
+          "last_checked": "2026-11-28T23:34:26Z"
+        },
+        {
           "name": "Messari",
           "description": "Provides API endpoints for thousands of crypto assets",
           "url": "https://messari.io/api",

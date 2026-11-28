@@ -232,6 +232,7 @@ APIs for cryptocurrency related services
 | <a href="https://localbitcoins.com/api-docs/" target="_blank">Localbitcoins</a> | P2P platform to buy and sell Bitcoins | none | Yes | unknown |
 | <a href="https://mempool.space/api" target="_blank">Mempool</a> | Bitcoin API Service focusing on the transaction fee | none | Yes | no |
 | <a href="https://www.mercadobitcoin.com.br/api-doc/" target="_blank">MercadoBitcoin</a> | Brazilian Cryptocurrency Information | none | Yes | unknown |
+| <a href="https://melega.space/developers" target="_blank">Melega Space Public Read API</a> | Public beta Web3 endpoint catalogue and platform component status | none | Yes | yes |
 | <a href="https://messari.io/api" target="_blank">Messari</a> | Provides API endpoints for thousands of crypto assets | none | Yes | unknown |
 | <a href="https://nexchange2.docs.apiary.io/" target="_blank">Nexchange</a> | Automated cryptocurrency exchange service | none | No | yes |
 | <a href="https://nomics.com/docs/" target="_blank">Nomics</a> | Historical and realtime cryptocurrency prices and market data | `apiKey` | Yes | yes |
