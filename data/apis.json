@@ -3821,6 +3821,17 @@
           "last_checked": "2025-09-08T16:47:43.525910"
         },
         {
+          "name": "Giky API Model Catalog",
+          "description": "Public catalog of image and video model availability, supported inputs and USD prices",
+          "url": "https://gikyapi.com/docs/#section-3",
+          "category": "Machine Learning",
+          "auth": "none",
+          "https": true,
+          "cors": "no",
+          "status": "active",
+          "last_checked": "2026-12-03T05:04:29.753766Z"
+        },
+        {
           "name": "Hirak FaceAPI",
           "description": "Face detection, face recognition with age estimation/gender estimation, accurate, no quota limits",
           "url": "https://faceapi.hirak.site/",
