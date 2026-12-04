@@ -857,6 +857,18 @@
           "last_checked": "2026-11-11T10:40:00"
         },
         {
+          "name": "GimmeProxy",
+          "description": "Returns one recently checked public proxy with optional country and protocol filters. The keyless endpoint allows 50 requests per IP per day.",
+          "url": "https://gimmeproxy.com/docs",
+          "category": "Development",
+          "auth": "none",
+          "https": true,
+          "cors": "yes",
+          "popularity": 0,
+          "status": "active",
+          "last_checked": "2026-12-04T22:05:18"
+        },
+        {
           "name": "Iconfinder",
           "description": "Icons",
           "url": "https://developer.iconfinder.com",
