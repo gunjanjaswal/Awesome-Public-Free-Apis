@@ -4721,6 +4721,17 @@
           "last_checked": "2025-09-08T16:47:43.516883"
         },
         {
+          "name": "0xArchive",
+          "description": "Real-time and historical Hyperliquid and Lighter market data: order books, trades, candles, funding and open interest",
+          "url": "https://docs.0xarchive.io/",
+          "category": "Cryptocurrency",
+          "auth": "`apiKey`",
+          "https": true,
+          "cors": "no",
+          "popularity": 85,
+          "status": "active"
+        },
+        {
           "name": "1inch",
           "description": "API for querying decentralize exchange",
           "url": "https://1inch.io/api/",
