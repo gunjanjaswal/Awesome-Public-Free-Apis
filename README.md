@@ -891,6 +891,7 @@ APIs for jobs related services
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
 | :--- | :--- | :---: | :---: | :---: |
 | <a href="https://developer.adzuna.com/overview" target="_blank">Adzuna</a> | Job board aggregator | `apiKey` | Yes | unknown |
+| <a href="https://www.aitrainingpay.com/developers" target="_blank">AI Training Pay</a> | Open AI training and data annotation jobs with listed hourly pay, from 16 platforms | none | Yes | yes |
 | <a href="https://documenter.getpostman.com/view/18545278/UVJbJdKh" target="_blank">Arbeitnow</a> | API for Job board aggregator in Europe / Remote | none | Yes | yes |
 | <a href="https://jobsuche.api.bund.dev/" target="_blank">Arbeitsamt</a> | API for the "Arbeitsamt", which is a german Job board aggregator | `OAuth` | Yes | unknown |
 | <a href="https://www.careerjet.com/partners/api/" target="_blank">Careerjet</a> | Job search engine | `apiKey` | No | unknown |
