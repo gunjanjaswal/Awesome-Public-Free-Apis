@@ -951,6 +951,7 @@ APIs for machine learning related services
 | <a href="https://docs.identity.ps/docs" target="_blank">IPS Online</a> | Face and License Plate Anonymization | `apiKey` | Yes | unknown |
 | <a href="https://irisnet.de/api/" target="_blank">Irisnet</a> | Realtime content moderation API that blocks or blurs unwanted images in real-time | `apiKey` | Yes | yes |
 | <a href="https://keen.io/" target="_blank">Keen IO</a> | Data Analytics | `apiKey` | Yes | unknown |
+| <a href="https://docs.keenable.ai" target="_blank">Keenable</a> | Web search and page fetch for AI agents: ranked results with snippets, and pages as clean markdown | `apiKey` | Yes | yes |
 | <a href="https://www.machinetutors.com/portfolio/MT_api.html" target="_blank">Machinetutors</a> | AI Solutions: Video/Image Classification & Tagging, NSFW, Icon/Image/Audio Search, NLP | `apiKey` | Yes | yes |
 | <a href="https://messengerx.rtfd.io" target="_blank">MessengerX.io</a> | A FREE API for developers to build and monetize personalized ML based chat apps | `apiKey` | Yes | yes |
 | <a href="https://nlpcloud.io" target="_blank">NLP Cloud</a> | NLP API using spaCy and transformers for NER, sentiments, classification, summarization, and more | `apiKey` | Yes | unknown |

@@ -3893,6 +3893,18 @@
           "last_checked": "2025-09-08T16:47:43.525984"
         },
         {
+          "name": "Keenable",
+          "description": "Web search and page fetch for AI agents: ranked results with snippets, and pages as clean markdown",
+          "url": "https://docs.keenable.ai",
+          "category": "Machine Learning",
+          "auth": "`apiKey`",
+          "https": true,
+          "cors": "yes",
+          "popularity": 1,
+          "status": "active",
+          "last_checked": "2026-12-03T09:00:00Z"
+        },
+        {
           "name": "Machinetutors",
           "description": "AI Solutions: Video/Image Classification & Tagging, NSFW, Icon/Image/Audio Search, NLP",
           "url": "https://www.machinetutors.com/portfolio/MT_api.html",
