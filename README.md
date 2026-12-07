@@ -295,7 +295,7 @@ APIs for data validation related services
 ### 👨‍💻 Development ![100 APIs](https://img.shields.io/badge/100-APIs-brightgreen)
 APIs for development related services
 
-*Note: Showing 100 of 283 APIs in this category.*
+*Note: Showing 100 of 284 APIs in this category.*
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
 | :--- | :--- | :---: | :---: | :---: |
@@ -370,6 +370,7 @@ APIs for development related services
 | <a href="https://github.com/harvardartmuseums/api-docs" target="_blank">Harvard Art Museums</a> | Art | `apiKey` | No | unknown |
 | <a href="https://icon.horse" target="_blank">Icon Horse</a> | Favicons for any website, with fallbacks | none | Yes | yes |
 | <a href="https://favicondl.com/documentation.html" target="_blank">FaviconDL</a> | Extract a website's favicon as JSON or PNG/ICO (16-512px), no key | none | Yes | yes |
+| <a href="https://gimmeproxy.com/docs" target="_blank">GimmeProxy</a> | Returns one recently checked public proxy with optional country and protocol filters. The keyless endpoint allows 50 requests per IP per day. | none | Yes | yes |
 | <a href="https://developer.iconfinder.com" target="_blank">Iconfinder</a> | Icons | `apiKey` | Yes | unknown |
 | <a href="https://img.icons8.com/" target="_blank">Icons8</a> | Icons (find "search icon" hyperlink in page) | none | Yes | unknown |
 | <a href="https://lordicon.com/" target="_blank">Lordicon</a> | Icons with predone Animations | none | Yes | yes |
@@ -398,7 +399,6 @@ APIs for development related services
 | <a href="https://github.com/fawazahmed0/quran-api#readme" target="_blank">Quran-api</a> | Free Quran API Service with 90+ different languages and 400+ translations | none | Yes | yes |
 | <a href="https://aninditabasu.github.io/indica/html/rv.html" target="_blank">Rig Veda</a> | Gods and poets, their categories, and the verse meters, with the mandal and sukta number | none | Yes | unknown |
 | <a href="https://docs.api.bible" target="_blank">The Bible</a> | Everything you need from the Bible in one discoverable place | `apiKey` | Yes | unknown |
-| <a href="https://api-thirukkural.web.app/" target="_blank">Thirukkural</a> | 1330 Thirukkural poems and explanation in Tamil and English | none | Yes | yes |
 
 
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
@@ -2768,6 +2768,7 @@ _Last updated: December 07, 2026_
 
 
 
+
 ## :rocket: Trending GitHub Repositories
 
 This section is automatically updated daily with trending API-related repositories from GitHub. Discover what the community is building and using right now!
@@ -2784,6 +2785,7 @@ This section is automatically updated daily with trending API-related repositori
 | [httpie/cli](https://github.com/httpie/cli) | 🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors... | 38.8k | Python |
 
 _Last updated: December 07, 2026_
+
 
 
 
