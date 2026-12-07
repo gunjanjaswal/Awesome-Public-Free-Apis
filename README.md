@@ -3872,6 +3872,7 @@ Thanks to everyone who has contributed APIs and improvements to this collection:
 - [@farhannk17](https://github.com/farhannk17) — added HUD Fair Market Rents & Income Limits (Government)
 - [@yumaheymans](https://github.com/yumaheymans) — added CareJobs.Now (Jobs)
 - [@sweesama](https://github.com/sweesama) — added FaviconDL (Development)
+- [@Nik5036350](https://github.com/Nik5036350) — added GimmeProxy (Development)
 
 Want to see your name here? [Open a pull request](https://github.com/gunjanjaswal/awesome-public-free-apis/pulls) or [submit an issue](https://github.com/gunjanjaswal/awesome-public-free-apis/issues).
 
