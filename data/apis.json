@@ -5507,6 +5507,17 @@
           "last_checked": "2025-09-08T16:47:43.517714"
         },
         {
+          "name": "AllRatesToday",
+          "description": "Real-time rates for 160+ currencies and official rates from 141 central banks, with a free plan",
+          "url": "https://allratestoday.com/docs/",
+          "category": "Currency Exchange",
+          "auth": "`apiKey`",
+          "https": true,
+          "cors": "unknown",
+          "popularity": 75,
+          "status": "active"
+        },
+        {
           "name": "Amdoren",
           "description": "Free currency API with over 150 currencies",
           "url": "https://www.amdoren.com/currency-api/",
