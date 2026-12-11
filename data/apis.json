@@ -5,6 +5,18 @@
       "description": "APIs for development related services",
       "apis": [
         {
+          "name": "500Toolbox MCP Server",
+          "description": "Hosted MCP server with 30 tools for network, SEO, hashing, PDF and image tasks",
+          "url": "https://www.500toolbox.com/api/mcp",
+          "category": "Development",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "popularity": 0,
+          "status": "active",
+          "last_checked": "2026-12-11T17:23:00Z"
+        },
+        {
           "name": "AdoptAPet",
           "description": "Resource to help get pets adopted",
           "url": "https://www.adoptapet.com/public/apis/pet_list.html",
