@@ -4115,6 +4115,17 @@
           "last_checked": "2025-09-08T16:47:43.516071"
         },
         {
+          "name": "Leadsets",
+          "description": "B2B people and company search, contact enrichment and work-email verification for AI agents; also a remote MCP server",
+          "url": "https://www.leadsets.ai/docs",
+          "category": "Business",
+          "auth": "`apiKey`",
+          "https": true,
+          "cors": "unknown",
+          "popularity": 75,
+          "status": "active"
+        },
+        {
           "name": "Mailchimp",
           "description": "Send marketing campaigns and transactional mails",
           "url": "https://mailchimp.com/developer/",
