@@ -14584,6 +14584,18 @@
           "last_checked": "2025-09-08T16:47:43.530090"
         },
         {
+          "name": "ParlayAPI Moneyline Preview",
+          "description": "Compare bookmaker prices for each team in up to five events per sport, with market update times where available.",
+          "url": "https://parlay-api.com/docs#quickstart",
+          "category": "Sports & Fitness",
+          "auth": "none",
+          "https": true,
+          "cors": "yes",
+          "popularity": 0,
+          "status": "active",
+          "last_checked": "2026-12-12T02:34:33"
+        },
+        {
           "name": "Premier League Standings",
           "description": "All Current Premier League Standings and Statistics",
           "url": "https://rapidapi.com/heisenbug/api/premier-league-live-scores/",
