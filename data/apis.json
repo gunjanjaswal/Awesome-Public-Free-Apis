@@ -10493,6 +10493,18 @@
           "last_checked": "2025-09-08T16:47:43.525466"
         },
         {
+          "name": "Health Vietnam",
+          "description": "Zero-auth OpenAPI 3.1 medical search, 2-level knowledge graph, and 37 stateless clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c) across 8 languages plus Remote MCP",
+          "url": "https://healthvietnam.com/en/ai-agent",
+          "category": "Health",
+          "auth": "none",
+          "https": true,
+          "cors": "yes",
+          "popularity": 75,
+          "status": "active",
+          "last_checked": "2026-12-14T14:53:00"
+        },
+        {
           "name": "Humanitarian Data Exchange",
           "description": "Humanitarian Data Exchange (HDX) is open platform for sharing data across crises and organisations",
           "url": "https://data.humdata.org/",
