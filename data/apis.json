@@ -13673,6 +13673,17 @@
       "description": "APIs for shopping related services",
       "apis": [
         {
+          "name": "AMZ Downloader",
+          "description": "Retrieve available Amazon product images, grouped variant images, and listing videos through REST extraction jobs and cached lookup. API key required. Eligible free accounts get five credits a month.",
+          "url": "https://amzdownloader.com/docs",
+          "category": "Shopping",
+          "auth": "`apiKey`",
+          "https": true,
+          "cors": "no",
+          "status": "active",
+          "last_checked": "2026-12-14T01:22:34.648582+00:00"
+        },
+        {
           "name": "Best Buy",
           "description": "Products, Buying Options, Categories, Recommendations, Stores and Commerce",
           "url": "https://bestbuyapis.github.io/api-documentation/#overview",
