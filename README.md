@@ -915,6 +915,7 @@ APIs for jobs related services
 <a id="machine-learning"></a>
 ### 🤖 Machine Learning ![43 APIs](https://img.shields.io/badge/43-APIs-brightgreen)
 APIs for machine learning related services
+- [GrexLabs](https://grexlabs.in) - OpenAI-compatible LLM API gateway routing 304 models from 25 labs through one endpoint, with 21 keyless free models and pay-as-you-go pricing.
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
 | :--- | :--- | :---: | :---: | :---: |
