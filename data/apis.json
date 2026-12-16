@@ -5717,6 +5717,17 @@
           "last_checked": "2025-09-08T16:47:43.517947"
         },
         {
+          "name": "NeoMundi Evidence Verification",
+          "description": "Verify the signature and payload hash of an issued AI measurement record without an API key",
+          "url": "https://github.com/neomundi-io/neomundi-evidence-gateway#check-it-yourself",
+          "category": "Data Validation",
+          "auth": "none",
+          "https": true,
+          "cors": "yes",
+          "status": "active",
+          "last_checked": "2026-12-16"
+        },
+        {
           "name": "Postman Echo",
           "description": "Test api server to receive and return value from HTTP method",
           "url": "https://www.postman-echo.com",
