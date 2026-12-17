@@ -3917,6 +3917,18 @@
           "last_checked": "2025-09-08T16:47:43.525997"
         },
         {
+          "name": "Magic Hour",
+          "description": "AI video, image, and audio generation and editing API (image-to-video, text-to-video, lip sync, face swap, voice) with free signup credits",
+          "url": "https://docs.magichour.ai/",
+          "category": "Machine Learning",
+          "auth": "`apiKey`",
+          "https": true,
+          "cors": "unknown",
+          "popularity": 75,
+          "status": "active",
+          "last_checked": "2026-12-17T11:01:17"
+        },
+        {
           "name": "MessengerX.io",
           "description": "A FREE API for developers to build and monetize personalized ML based chat apps",
           "url": "https://messengerx.rtfd.io",
