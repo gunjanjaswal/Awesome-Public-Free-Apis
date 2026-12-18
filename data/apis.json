@@ -4841,6 +4841,18 @@
           "last_checked": "2025-09-08T16:47:43.516994"
         },
         {
+          "name": "Bitpont Bridge Tokens",
+          "description": "Look up bridge token contract addresses and decimals by chain ID. Check provider coverage before treating a missing token as unavailable.",
+          "url": "https://www.bitpont.com/developers/api-reference/",
+          "category": "Cryptocurrency",
+          "auth": "none",
+          "https": true,
+          "cors": "yes",
+          "popularity": 0,
+          "status": "active",
+          "last_checked": "2026-12-18T17:20:11"
+        },
+        {
           "name": "Bittrex",
           "description": "Next Generation Crypto Trading Platform",
           "url": "https://bittrex.github.io/api/v3",
