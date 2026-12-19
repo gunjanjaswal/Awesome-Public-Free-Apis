@@ -10289,6 +10289,16 @@
       "description": "APIs for health related services",
       "apis": [
         {
+          "name": "OpiCalc Clinical & Drug API",
+          "description": "Structured clinical drug data, interaction screening, calculator computation and guideline search.",
+          "url": "https://www.opicalc.com/developers/docs",
+          "category": "Health",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "status": "active"
+        },
+        {
           "name": "CMS.gov",
           "description": "Access to the data from the CMS - medicare.gov",
           "url": "https://data.cms.gov/provider-data/",
