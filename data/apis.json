@@ -4043,6 +4043,18 @@
           "last_checked": "2025-09-08T16:47:43.515941"
         },
         {
+          "name": "B2B Influencers",
+          "description": "Search B2B creators, newsletters and podcasts by topic and look up publications by sponsor.",
+          "url": "https://b2binfluencer.marketing/for-agents/",
+          "category": "Business",
+          "auth": "none",
+          "https": true,
+          "cors": "yes",
+          "popularity": 0,
+          "status": "active",
+          "last_checked": "2026-12-21T06:12:23"
+        },
+        {
           "name": "Clearbit Logo",
           "description": "Search for company logos and embed them in your projects",
           "url": "https://clearbit.com/docs#logo-api",
