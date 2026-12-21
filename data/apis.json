@@ -869,6 +869,18 @@
           "last_checked": "2026-12-04T22:05:18"
         },
         {
+          "name": "ASOAPI",
+          "description": "App Store intelligence REST API and remote MCP server for daily charts, 1-star reviews, and keyword data.",
+          "url": "https://asoapi.dev/docs",
+          "category": "Development",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "popularity": 0,
+          "status": "active",
+          "last_checked": "2026-12-21T08:15:00"
+        },
+        {
           "name": "Iconfinder",
           "description": "Icons",
           "url": "https://developer.iconfinder.com",
