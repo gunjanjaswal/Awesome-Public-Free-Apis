@@ -14087,6 +14087,18 @@
           "last_checked": "2025-09-08T16:47:43.529613"
         },
         {
+          "name": "Maestro B2B Ad Library",
+          "description": "Filter archived LinkedIn and Meta ads by platform and format to find advertisers and original ad links.",
+          "url": "https://library.maestrogtm.com/agent-guide.md",
+          "category": "Social",
+          "auth": "none",
+          "https": true,
+          "cors": "yes",
+          "popularity": 0,
+          "status": "active",
+          "last_checked": "2026-12-21T06:53:21"
+        },
+        {
           "name": "Meetup.com",
           "description": "Data about Meetups from Meetup.com",
           "url": "https://www.meetup.com/api/guide",
