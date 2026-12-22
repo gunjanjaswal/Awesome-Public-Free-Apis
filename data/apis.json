@@ -2285,6 +2285,18 @@
           "last_checked": "2025-09-08T16:47:43.519116"
         },
         {
+          "name": "NoctHost Deployable Catalog",
+          "description": "Cloud server availability by provider, city and machine type",
+          "url": "https://api.nocthost.com/public/v1/deployable",
+          "category": "Development",
+          "auth": "none",
+          "https": true,
+          "cors": "yes",
+          "popularity": 0,
+          "status": "active",
+          "last_checked": "2026-12-22T08:06:06"
+        },
+        {
           "name": "npm Registry",
           "description": "Query information about your favorite Node.js libraries programatically",
           "url": "https://github.com/npm/registry/blob/master/docs/REGISTRY-API.md",
