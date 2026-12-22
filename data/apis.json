@@ -5441,6 +5441,17 @@
           "last_checked": "2025-09-08T16:47:43.517641"
         },
         {
+          "name": "SomeNano",
+          "description": "Free public Nano (XNO) node RPC: account balances, history, blocks and network status",
+          "url": "https://node.somenano.com",
+          "category": "Cryptocurrency",
+          "auth": "none",
+          "https": true,
+          "cors": "yes",
+          "popularity": 60,
+          "status": "active"
+        },
+        {
           "name": "Technical Analysis",
           "description": "Cryptocurrency prices and technical analysis",
           "url": "https://technical-analysis-api.com",
