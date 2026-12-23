@@ -174,7 +174,7 @@ APIs for cloud storage related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="cryptocurrency"></a>
-### 💰 Cryptocurrency ![64 APIs](https://img.shields.io/badge/64-APIs-brightgreen)
+### 💰 Cryptocurrency ![65 APIs](https://img.shields.io/badge/65-APIs-brightgreen)
 APIs for cryptocurrency related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -233,6 +233,7 @@ APIs for cryptocurrency related services
 | <a href="https://mempool.space/api" target="_blank">Mempool</a> | Bitcoin API Service focusing on the transaction fee | none | Yes | no |
 | <a href="https://www.mercadobitcoin.com.br/api-doc/" target="_blank">MercadoBitcoin</a> | Brazilian Cryptocurrency Information | none | Yes | unknown |
 | <a href="https://messari.io/api" target="_blank">Messari</a> | Provides API endpoints for thousands of crypto assets | none | Yes | unknown |
+| <a href="https://www.mooncatcherwire.com/agents/" target="_blank">Mooncatcher Wire</a> | Free live crypto news wire ranked by market impact, with RSS feed and keyless read-only MCP server | none | Yes | unknown |
 | <a href="https://nexchange2.docs.apiary.io/" target="_blank">Nexchange</a> | Automated cryptocurrency exchange service | none | No | yes |
 | <a href="https://nomics.com/docs/" target="_blank">Nomics</a> | Historical and realtime cryptocurrency prices and market data | `apiKey` | Yes | yes |
 | <a href="https://doc.novadax.com/en-US/#introduction" target="_blank">NovaDax</a> | NovaDAX API to access all market data, trading management endpoints | `apiKey` | Yes | unknown |
