@@ -6232,7 +6232,7 @@
           "category": "Finance",
           "auth": "none",
           "https": true,
-          "cors": "unknown",
+          "cors": "yes",
           "popularity": 50,
           "status": "active"
         },
