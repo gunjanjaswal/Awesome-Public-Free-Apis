@@ -6226,6 +6226,17 @@
       "description": "APIs for finance related services",
       "apis": [
         {
+          "name": "AI K-Stock Data",
+          "description": "Korean equities (KOSPI/KOSDAQ/KONEX) T+1 confirmed closes, DART disclosure timestamps and quarterly earnings, free API and remote MCP (not real-time)",
+          "url": "https://aikstockdata.com",
+          "category": "Finance",
+          "auth": "none",
+          "https": true,
+          "cors": "unknown",
+          "popularity": 50,
+          "status": "active"
+        },
+        {
           "name": "VAT Validation",
           "description": "Validate VAT numbers and calculate VAT rates",
           "url": "https://www.abstractapi.com/vat-validation-rates-api",
