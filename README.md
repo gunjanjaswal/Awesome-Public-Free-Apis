@@ -174,7 +174,7 @@ APIs for cloud storage related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="cryptocurrency"></a>
-### 💰 Cryptocurrency ![64 APIs](https://img.shields.io/badge/64-APIs-brightgreen)
+### 💰 Cryptocurrency ![65 APIs](https://img.shields.io/badge/65-APIs-brightgreen)
 APIs for cryptocurrency related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -239,6 +239,7 @@ APIs for cryptocurrency related services
 | <a href="https://www.okex.com/docs/" target="_blank">OKEx</a> | Cryptocurrency exchange based in Seychelles | `apiKey` | Yes | unknown |
 | <a href="https://docs.poloniex.com" target="_blank">Poloniex</a> | US based digital asset exchange | `apiKey` | Yes | unknown |
 | <a href="https://docs.solana.com/developing/clients/jsonrpc-api" target="_blank">Solana JSON RPC</a> | Provides various endpoints to interact with the Solana Blockchain | none | Yes | unknown |
+| <a href="https://node.somenano.com" target="_blank">SomeNano</a> | Free public Nano (XNO) node RPC: account balances, history, blocks and network status | none | Yes | yes |
 | <a href="https://technical-analysis-api.com" target="_blank">Technical Analysis</a> | Cryptocurrency prices and technical analysis | `apiKey` | Yes | no |
 | <a href="https://docs.valr.com/" target="_blank">VALR</a> | Cryptocurrency Exchange based in South Africa | `apiKey` | Yes | unknown |
 | <a href="https://www.worldcoinindex.com/apiservice" target="_blank">WorldCoinIndex</a> | Cryptocurrencies Prices | `apiKey` | Yes | unknown |
@@ -458,11 +459,12 @@ APIs for environment related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="finance"></a>
-### 💵 Finance ![45 APIs](https://img.shields.io/badge/45-APIs-brightgreen)
+### 💵 Finance ![46 APIs](https://img.shields.io/badge/46-APIs-brightgreen)
 APIs for finance related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
 | :--- | :--- | :---: | :---: | :---: |
+| <a href="https://aikstockdata.com" target="_blank">AI K-Stock Data</a> | Korean equities (KOSPI/KOSDAQ/KONEX) T+1 confirmed closes, DART disclosure timestamps and quarterly earnings, free API and remote MCP (not real-time) | none | Yes | unknown |
 | <a href="https://www.abstractapi.com/vat-validation-rates-api" target="_blank">VAT Validation</a> | Validate VAT numbers and calculate VAT rates | `apiKey` | Yes | yes |
 | <a href="https://aletheiaapi.com/" target="_blank">Aletheia</a> | Insider trading data, earnings call analysis, financial statements, and more | `apiKey` | Yes | yes |
 | <a href="https://alpaca.markets/docs/api-documentation/api-v2/market-data/alpaca-data-api-v2/" target="_blank">Alpaca</a> | Realtime and historical market data on all US equities and ETFs | `apiKey` | Yes | yes |
@@ -1698,11 +1700,12 @@ This section is automatically updated daily with trending API-specific repositor
 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | A collective list of free APIs | 506.1k | Python |
 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) | 161.9k | Svelte |
 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The... | 152.8k | Python |
-| [earendil-works/pi](https://github.com/earendil-works/pi) | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI | 129.1k | TypeScript |
+| [earendil-works/pi](https://github.com/earendil-works/pi) | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI | 129.2k | TypeScript |
 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, ... | 123.3k | Python |
 | [fastapi/fastapi](https://github.com/fastapi/fastapi) | FastAPI framework, high performance, easy to learn, fast to code, ready for production | 105.6k | Python |
 
 _Last updated: December 24, 2026_
+
 
 
 
@@ -2824,6 +2827,7 @@ This section is automatically updated daily with trending API-related repositori
 | [httpie/cli](https://github.com/httpie/cli) | 🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors... | 38.8k | Python |
 
 _Last updated: December 24, 2026_
+
 
 
 
