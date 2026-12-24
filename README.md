@@ -464,9 +464,8 @@ APIs for finance related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
 | :--- | :--- | :---: | :---: | :---: |
-| <a href="https://aikstockdata.com" target="_blank">AI K-Stock Data</a> | Korean equities (KOSPI/KOSDAQ/KONEX) T+1 confirmed closes, DART disclosure timestamps and quarterly earnings, free API and remote MCP (not real-time) | none | Yes | unknown |
-| <a href="https://www.abstractapi.com/vat-validation-rates-api" target="_blank">VAT Validation</a> | Validate VAT numbers and calculate VAT rates | `apiKey` | Yes | yes |
 | <a href="https://aikstockdata.com" target="_blank">AI K-Stock Data</a> | Korean equities (KOSPI/KOSDAQ/KONEX) T+1 confirmed closes, DART disclosure timestamps and quarterly earnings, free API and remote MCP (not real-time) | none | Yes | yes |
+| <a href="https://www.abstractapi.com/vat-validation-rates-api" target="_blank">VAT Validation</a> | Validate VAT numbers and calculate VAT rates | `apiKey` | Yes | yes |
 | <a href="https://aletheiaapi.com/" target="_blank">Aletheia</a> | Insider trading data, earnings call analysis, financial statements, and more | `apiKey` | Yes | yes |
 | <a href="https://alpaca.markets/docs/api-documentation/api-v2/market-data/alpaca-data-api-v2/" target="_blank">Alpaca</a> | Realtime and historical market data on all US equities and ETFs | `apiKey` | Yes | yes |
 | <a href="https://www.alphavantage.co/" target="_blank">Alpha Vantage</a> | Realtime and historical stock data | `apiKey` | Yes | unknown |
@@ -2812,6 +2811,7 @@ _Last updated: December 24, 2026_
 
 
 
+
 ## :rocket: Trending GitHub Repositories
 
 This section is automatically updated daily with trending API-related repositories from GitHub. Discover what the community is building and using right now!
@@ -2828,6 +2828,7 @@ This section is automatically updated daily with trending API-related repositori
 | [httpie/cli](https://github.com/httpie/cli) | 🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors... | 38.8k | Python |
 
 _Last updated: December 24, 2026_
+
 
 
 
