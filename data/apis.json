@@ -11571,6 +11571,17 @@
           "last_checked": "2025-09-08T16:47:43.526797"
         },
         {
+          "name": "Baywick",
+          "description": "Recorded house sales for England and Wales from HM Land Registry, through a free read-only MCP server",
+          "url": "https://www.baywick.co.uk/developers/mcp/",
+          "category": "Open Data",
+          "auth": "none",
+          "https": true,
+          "cors": "unknown",
+          "popularity": 0,
+          "status": "active"
+        },
+        {
           "name": "Black History Facts",
           "description": "Contribute or search one of the largest black history fact databases on the web",
           "url": "https://www.blackhistoryapi.io/docs",
