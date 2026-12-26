@@ -6717,6 +6717,17 @@
           "last_checked": "2025-09-08T16:47:43.521423"
         },
         {
+          "name": "Trifecta Signals",
+          "description": "Free JSON feeds: market sentiment gauge, market oscillator, US consumer health and inflation data, and Sharpe ratio lookup",
+          "url": "https://trifectasignals.com/api",
+          "category": "Finance",
+          "auth": "none",
+          "https": true,
+          "cors": "yes",
+          "popularity": 50,
+          "status": "active"
+        },
+        {
           "name": "Twelve Data",
           "description": "Stock market data (real-time & historical)",
           "url": "https://twelvedata.com/",
