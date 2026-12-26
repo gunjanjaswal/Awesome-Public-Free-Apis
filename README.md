@@ -505,6 +505,7 @@ APIs for finance related services
 | <a href="https://www.Styvio.com" target="_blank">Styvio</a> | Realtime and historical stock data and current stock sentiment | `apiKey` | Yes | unknown |
 | <a href="https://apilayer.com/marketplace/tax_data-api" target="_blank">Tax Data API</a> | Instant VAT number and tax validation across the globe | `apiKey` | Yes | unkown |
 | <a href="https://developer.tradier.com" target="_blank">Tradier</a> | US equity/option market data (delayed, intraday, historical) | `OAuth` | Yes | yes |
+| <a href="https://trifectasignals.com/api" target="_blank">Trifecta Signals</a> | Free JSON feeds: market sentiment gauge, market oscillator, US consumer health and inflation data, and Sharpe ratio lookup | none | Yes | yes |
 | <a href="https://twelvedata.com/" target="_blank">Twelve Data</a> | Stock market data (real-time & historical) | `apiKey` | Yes | unknown |
 | <a href="https://dashboard.nbshare.io/apps/reddit/api/" target="_blank">WallstreetBets</a> | WallstreetBets Stock Comments Sentiment Analysis | none | Yes | unknown |
 | <a href="https://www.yahoofinanceapi.com/" target="_blank">Yahoo Finance</a> | Real time low latency Yahoo Finance API for stock market, crypto currencies, and currency exchange | `apiKey` | Yes | yes |
