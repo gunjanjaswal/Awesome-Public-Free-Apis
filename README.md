@@ -3981,6 +3981,7 @@ Thanks to everyone who has contributed APIs and improvements to this collection:
 - [@na77tech-creator](https://github.com/na77tech-creator) — added AI K-Stock Data (Finance)
 - [@trifectasignals](https://github.com/trifectasignals) — added Trifecta Signals (Finance)
 - [@pbourdon71](https://github.com/pbourdon71) — added NFLMeta (Sports & Fitness)
+- [@gonzaloreciog](https://github.com/gonzaloreciog) — added Feel.cash Tokenized Stocks (Finance)
 
 Want to see your name here? [Open a pull request](https://github.com/gunjanjaswal/awesome-public-free-apis/pulls) or [submit an issue](https://github.com/gunjanjaswal/awesome-public-free-apis/issues).
 
