@@ -6393,6 +6393,17 @@
           "last_checked": "2025-09-08T16:47:43.521121"
         },
         {
+          "name": "Feel.cash Tokenized Stocks",
+          "description": "Compare indicative tokenized stock buy and sell quotes by issuer, network and order size, with per-share prices before fees and timestamps",
+          "url": "https://feel.cash/agents#agents-api",
+          "category": "Finance",
+          "auth": "none",
+          "https": true,
+          "cors": "yes",
+          "popularity": 50,
+          "status": "active"
+        },
+        {
           "name": "Finage",
           "description": "Finage is a stock, currency, cryptocurrency, indices, and ETFs real-time & historical data provider",
           "url": "https://finage.co.uk",
