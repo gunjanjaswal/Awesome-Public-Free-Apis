@@ -3,6 +3,11 @@
 All notable manual changes to this API collection are documented here.
 Automated data refreshes (popularity, status, dates) are not listed.
 
+## 2026-12-27
+
+### Removed
+- 62 APIs whose domains no longer resolve in DNS (checked twice, including the www and bare variants). Category counts in the README are updated to match.
+
 ## 2026-06-26
 
 ### Added
