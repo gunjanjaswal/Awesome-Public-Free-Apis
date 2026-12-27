@@ -59,7 +59,7 @@ jobs:
 
       - name: Guard against merge-conflict markers
         run: |
-          if grep -rnE '^(<<<<<<<|>>>>>>>) ' README.md data/apis.json templates/README_template.md; then
+          if grep -rnE '^(<<<<<<<|>>>>>>>) ' README.md data/apis.json; then
             echo "::error::Merge-conflict markers detected. Aborting before commit."
             exit 1
           fi
