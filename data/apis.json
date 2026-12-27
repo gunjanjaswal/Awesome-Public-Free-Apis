@@ -14581,6 +14581,17 @@
           "last_checked": "2025-09-08T16:47:43.530054"
         },
         {
+          "name": "NFLMeta",
+          "description": "NFL scores, play-by-play, player statistics, rosters and practice participation",
+          "url": "https://nflmeta.org/api-docs",
+          "category": "Sports & Fitness",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "popularity": 50,
+          "status": "active"
+        },
+        {
           "name": "NHL Records and Stats",
           "description": "NHL historical data and statistics",
           "url": "https://gitlab.com/dword4/nhlapi",

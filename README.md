@@ -1374,7 +1374,7 @@ APIs for social related services
 ### ⚽ Sports & Fitness ![100 APIs](https://img.shields.io/badge/100-APIs-brightgreen)
 APIs for sports & fitness related services
 
-*Note: Showing 100 of 101 APIs in this category.*
+*Note: Showing 100 of 102 APIs in this category.*
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
 | :--- | :--- | :---: | :---: | :---: |
@@ -3972,6 +3972,8 @@ Thanks to everyone who has contributed APIs and improvements to this collection:
 - [@Nik5036350](https://github.com/Nik5036350) — added GimmeProxy (Development)
 - [@dhyabi2](https://github.com/dhyabi2) — added SomeNano (Cryptocurrency)
 - [@na77tech-creator](https://github.com/na77tech-creator) — added AI K-Stock Data (Finance)
+- [@trifectasignals](https://github.com/trifectasignals) — added Trifecta Signals (Finance)
+- [@pbourdon71](https://github.com/pbourdon71) — added NFLMeta (Sports & Fitness)
 
 Want to see your name here? [Open a pull request](https://github.com/gunjanjaswal/awesome-public-free-apis/pulls) or [submit an issue](https://github.com/gunjanjaswal/awesome-public-free-apis/issues).
 
