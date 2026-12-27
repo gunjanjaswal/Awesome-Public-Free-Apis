@@ -1396,6 +1396,7 @@ APIs for sports & fitness related services
 | <a href="https://appac.github.io/mlb-data-api-docs/" target="_blank">MLB Records and Stats</a> | Current and historical MLB statistics | none | No | unknown |
 | <a href="https://rapidapi.com/api-sports/api/api-nba/" target="_blank">NBA Data</a> | All NBA Stats DATA, Games, Livescore, Standings, Statistics | `apiKey` | Yes | unknown |
 | <a href="https://any-api.com/nba_com/nba_com/docs/API_Description" target="_blank">NBA Stats</a> | Current and historical NBA Statistics | none | Yes | unknown |
+| <a href="https://nflmeta.org/api-docs" target="_blank">NFLMeta</a> | NFL scores, play-by-play, player statistics, rosters and practice participation | apiKey | Yes | no |
 | <a href="https://gitlab.com/dword4/nhlapi" target="_blank">NHL Records and Stats</a> | NHL historical data and statistics | none | Yes | unknown |
 | <a href="https://data.oddsmagnet.com" target="_blank">Oddsmagnet</a> | Odds history from multiple UK bookmakers | none | Yes | yes |
 | <a href="https://www.openligadb.de" target="_blank">OpenLigaDB</a> | Crowd sourced sports league results | none | Yes | yes |
@@ -1477,7 +1478,6 @@ APIs for sports & fitness related services
 | <a href="https://developer.wmata.com/" target="_blank">Transport for Washington, US</a> | Washington Metro transport API | `OAuth` | Yes | unknown |
 | <a href="https://transport.rest" target="_blank">transport.rest</a> | Community maintained, developer-friendly public transport API | none | Yes | yes |
 | <a href="https://developer-tripadvisor.com/home/" target="_blank">Tripadvisor</a> | Rating content for a hotel, restaurant, attraction or destination | `apiKey` | Yes | unknown |
-| <a href="https://developer.uber.com/products" target="_blank">Uber</a> | Uber ride requests and price estimation | `OAuth` | Yes | yes |
 
 
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
@@ -2819,6 +2819,7 @@ _Last updated: December 27, 2026_
 
 
 
+
 ## :rocket: Trending GitHub Repositories
 
 This section is automatically updated daily with trending API-related repositories from GitHub. Discover what the community is building and using right now!
@@ -2835,6 +2836,7 @@ This section is automatically updated daily with trending API-related repositori
 | [httpie/cli](https://github.com/httpie/cli) | 🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors... | 38.8k | Python |
 
 _Last updated: December 27, 2026_
+
 
 
 
