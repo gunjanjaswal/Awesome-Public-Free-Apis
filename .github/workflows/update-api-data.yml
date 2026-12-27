@@ -68,7 +68,7 @@ jobs:
       - name: Commit and push changes
         run: |
           git config --local user.email "gunjanjaswal@gmail.com"
-          git config --local user.name "Gunjan Jaswaal"
+          git config --local user.name "gunjanjaswal"
           git add README.md
           git status
           echo "Checking for changes to commit..."
