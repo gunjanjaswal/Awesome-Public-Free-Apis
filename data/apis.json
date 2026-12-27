@@ -305,18 +305,6 @@
           "last_checked": "2025-09-08T16:47:43.514453"
         },
         {
-          "name": "Zoo Animals",
-          "description": "Facts and pictures of zoo animals",
-          "url": "https://zoo-animal-api.herokuapp.com/",
-          "category": "Development",
-          "auth": "none",
-          "https": true,
-          "cors": "yes",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.514468"
-        },
-        {
           "name": "AniAPI",
           "description": "Anime discovery, streaming & syncing with trackers",
           "url": "https://aniapi.com/docs/",
@@ -499,7 +487,7 @@
         {
           "name": "Studio Ghibli",
           "description": "Resources from Studio Ghibli films",
-          "url": "https://ghibliapi.herokuapp.com",
+          "url": "https://ghibliapi.vercel.app/",
           "category": "Development",
           "auth": "none",
           "https": true,
@@ -523,7 +511,7 @@
         {
           "name": "Waifu.im",
           "description": "Get waifu pictures from an archive of over 4000 images and multiple tags",
-          "url": "https://waifu.im/docs",
+          "url": "https://waifu.im/",
           "category": "Development",
           "auth": "none",
           "https": true,
@@ -629,18 +617,6 @@
           "last_checked": "2025-09-08T16:47:43.514872"
         },
         {
-          "name": "Metacert",
-          "description": "Metacert Link Flagging",
-          "url": "https://metacert.com/",
-          "category": "Development",
-          "auth": "`apiKey`",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.514886"
-        },
-        {
           "name": "NoPhishy",
           "description": "Check links to see if they're known phishing attempts",
           "url": "https://rapidapi.com/Amiichu/api/exerra-phishing-check/",
@@ -691,7 +667,7 @@
         {
           "name": "VirusTotal",
           "description": "VirusTotal File/URL Analysis",
-          "url": "https://www.virustotal.com/en/documentation/public-api/",
+          "url": "https://docs.virustotal.com/reference/overview",
           "category": "Development",
           "auth": "`apiKey`",
           "https": true,
@@ -943,7 +919,7 @@
         {
           "name": "Rijksmuseum",
           "description": "RijksMuseum Data",
-          "url": "https://data.rijksmuseum.nl/object-metadata/api/",
+          "url": "https://data.rijksmuseum.nl/docs/",
           "category": "Development",
           "auth": "`apiKey`",
           "https": true,
@@ -963,18 +939,6 @@
           "popularity": 85,
           "status": "active",
           "last_checked": "2025-09-08T16:47:43.515308"
-        },
-        {
-          "name": "xColors",
-          "description": "Generate & convert colors",
-          "url": "https://x-colors.herokuapp.com/",
-          "category": "Development",
-          "auth": "none",
-          "https": true,
-          "cors": "yes",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.515322"
         },
         {
           "name": "Bhagavad Gita",
@@ -1059,18 +1023,6 @@
           "popularity": 85,
           "status": "active",
           "last_checked": "2025-09-08T16:47:43.515709"
-        },
-        {
-          "name": "GurbaniNow",
-          "description": "Fast and Accurate Gurbani RESTful API",
-          "url": "https://github.com/GurbaniNow/api",
-          "category": "Development",
-          "auth": "none",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.515723"
         },
         {
           "name": "Gutendex",
@@ -1159,7 +1111,7 @@
         {
           "name": "Rig Veda",
           "description": "Gods and poets, their categories, and the verse meters, with the mandal and sukta number",
-          "url": "https://aninditabasu.github.io/indica/html/rv.html",
+          "url": "https://aninditabasu.github.io/indica/topics/about_rv.html",
           "category": "Development",
           "auth": "none",
           "https": true,
@@ -1195,7 +1147,7 @@
         {
           "name": "Vedic Society",
           "description": "Descriptions of all nouns (names, places, animals, things) from vedic literature",
-          "url": "https://aninditabasu.github.io/indica/html/vs.html",
+          "url": "https://aninditabasu.github.io/indica/topics/about_vs.html",
           "category": "Development",
           "auth": "none",
           "https": true,
@@ -1889,18 +1841,6 @@
           "last_checked": "2025-09-08T16:47:43.518732"
         },
         {
-          "name": "Httpbin Cloudflare",
-          "description": "A Simple HTTP Request & Response Service with HTTP/3 Support by Cloudflare",
-          "url": "https://cloudflare-quic.com/b/",
-          "category": "Development",
-          "auth": "none",
-          "https": true,
-          "cors": "yes",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.518745"
-        },
-        {
           "name": "Hunter",
           "description": "API for domain search, professional email finder, author finder and email verifier",
           "url": "https://hunter.io/api",
@@ -2129,18 +2069,6 @@
           "last_checked": "2025-09-08T16:47:43.519004"
         },
         {
-          "name": "Micro DB",
-          "description": "Simple database service",
-          "url": "https://m3o.com/db",
-          "category": "Development",
-          "auth": "`apiKey`",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.519031"
-        },
-        {
           "name": "MicroENV",
           "description": "Fake Rest API for developers",
           "url": "https://microenv.com/",
@@ -2275,7 +2203,7 @@
         {
           "name": "oyyi",
           "description": "API for Fake Data, image/video conversion, optimization, pdf optimization and thumbnail generation",
-          "url": "https://oyyi.xyz/docs/1.0",
+          "url": "https://oyyi.xyz/docs",
           "category": "Development",
           "auth": "none",
           "https": true,
@@ -2611,7 +2539,7 @@
         {
           "name": "Wandbox",
           "description": "Code compiler supporting 35+ languages mentioned at wandbox.org",
-          "url": "https://github.com/melpon/wandbox/blob/master/kennel2/API.rst",
+          "url": "https://github.com/melpon/wandbox",
           "category": "Development",
           "auth": "none",
           "https": true,
@@ -2693,18 +2621,6 @@
           "last_checked": "2025-09-08T16:47:43.519711"
         },
         {
-          "name": "Indonesia Dictionary",
-          "description": "Indonesia dictionary many words",
-          "url": "https://new-kbbi-api.herokuapp.com/",
-          "category": "Development",
-          "auth": "none",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.519725"
-        },
-        {
           "name": "Lingua Robot",
           "description": "Word definitions, pronunciations, synonyms, antonyms and others",
           "url": "https://www.linguarobot.io",
@@ -2727,18 +2643,6 @@
           "popularity": 85,
           "status": "active",
           "last_checked": "2025-09-08T16:47:43.519756"
-        },
-        {
-          "name": "OwlBot",
-          "description": "Definitions with example sentence and photo if available",
-          "url": "https://owlbot.info/",
-          "category": "Development",
-          "auth": "`apiKey`",
-          "https": true,
-          "cors": "yes",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.519769"
         },
         {
           "name": "Oxford",
@@ -3323,18 +3227,6 @@
           "last_checked": "2025-09-08T16:47:43.515360"
         },
         {
-          "name": "Micro User Service",
-          "description": "User management and authentication",
-          "url": "https://m3o.com/user",
-          "category": "Authentication",
-          "auth": "`apiKey`",
-          "https": true,
-          "cors": "no",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.515372"
-        },
-        {
           "name": "MojoAuth",
           "description": "Secure and modern passwordless authentication platform",
           "url": "https://mojoauth.com",
@@ -3535,7 +3427,7 @@
         {
           "name": "Excuser",
           "description": "Get random excuses for various situations",
-          "url": "https://excuser.herokuapp.com/",
+          "url": "https://excuser-three.vercel.app/",
           "category": "Machine Learning",
           "auth": "none",
           "https": true,
@@ -3677,18 +3569,6 @@
           "last_checked": "2025-09-08T16:47:43.525897"
         },
         {
-          "name": "EXUDE-API",
-          "description": "Used for the primary ways for filtering the stopping, stemming words from the text data",
-          "url": "http://uttesh.com/exude-api/",
-          "category": "Machine Learning",
-          "auth": "none",
-          "https": true,
-          "cors": "yes",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.525910"
-        },
-        {
           "name": "Hirak FaceAPI",
           "description": "Face detection, face recognition with age estimation/gender estimation, accurate, no quota limits",
           "url": "https://faceapi.hirak.site/",
@@ -3727,7 +3607,7 @@
         {
           "name": "Irisnet",
           "description": "Realtime content moderation API that blocks or blurs unwanted images in real-time",
-          "url": "https://irisnet.de/api/",
+          "url": "https://api.irisnet.de/webjars/swagger-ui/index.html",
           "category": "Machine Learning",
           "auth": "`apiKey`",
           "https": true,
@@ -3751,7 +3631,7 @@
         {
           "name": "Machinetutors",
           "description": "AI Solutions: Video/Image Classification & Tagging, NSFW, Icon/Image/Audio Search, NLP",
-          "url": "https://www.machinetutors.com/portfolio/MT_api.html",
+          "url": "https://machinetutors.com/api/",
           "category": "Machine Learning",
           "auth": "`apiKey`",
           "https": true,
@@ -4555,7 +4435,7 @@
         {
           "name": "0x",
           "description": "API for querying token and pool stats across various liquidity pools",
-          "url": "https://0x.org/api",
+          "url": "https://docs.0x.org/",
           "category": "Cryptocurrency",
           "auth": "none",
           "https": true,
@@ -4673,18 +4553,6 @@
           "last_checked": "2025-09-08T16:47:43.516994"
         },
         {
-          "name": "Bittrex",
-          "description": "Next Generation Crypto Trading Platform",
-          "url": "https://bittrex.github.io/api/v3",
-          "category": "Cryptocurrency",
-          "auth": "`apiKey`",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.517006"
-        },
-        {
           "name": "Block",
           "description": "Bitcoin Payment, Wallet & Transaction Data",
           "url": "https://block.io/docs/basic",
@@ -4747,7 +4615,7 @@
         {
           "name": "Bybit",
           "description": "Cryptocurrency data feed and algorithmic trading",
-          "url": "https://bybit-exchange.github.io/docs/linear/#t-introduction",
+          "url": "https://bybit-exchange.github.io/docs/v5/intro",
           "category": "Cryptocurrency",
           "auth": "`apiKey`",
           "https": true,
@@ -4839,18 +4707,6 @@
           "popularity": 85,
           "status": "active",
           "last_checked": "2025-09-08T16:47:43.517202"
-        },
-        {
-          "name": "Coinlib",
-          "description": "Crypto Currency Prices",
-          "url": "https://coinlib.io/apidocs",
-          "category": "Cryptocurrency",
-          "auth": "`apiKey`",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.517215"
         },
         {
           "name": "Coinlore",
@@ -5115,18 +4971,6 @@
           "popularity": 85,
           "status": "active",
           "last_checked": "2025-09-08T16:47:43.517511"
-        },
-        {
-          "name": "Localbitcoins",
-          "description": "P2P platform to buy and sell Bitcoins",
-          "url": "https://localbitcoins.com/api-docs/",
-          "category": "Cryptocurrency",
-          "auth": "none",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.517523"
         },
         {
           "name": "Mempool",
@@ -5484,7 +5328,7 @@
         {
           "name": "VATComply.com",
           "description": "Exchange rates, geolocation and VAT number validation",
-          "url": "https://www.vatcomply.com/documentation",
+          "url": "https://www.vatcomply.com/",
           "category": "Currency Exchange",
           "auth": "none",
           "https": true,
@@ -5770,9 +5614,9 @@
           "last_checked": "2025-09-08T16:47:43.520493"
         },
         {
-          "name": "Sendinblue",
+          "name": "Brevo (formerly Sendinblue)",
           "description": "A service that provides solutions relating to marketing and/or transactional email and/or SMS",
-          "url": "https://developers.sendinblue.com/docs",
+          "url": "https://developers.brevo.com/docs/getting-started",
           "category": "Email",
           "auth": "`apiKey`",
           "https": true,
@@ -5838,7 +5682,7 @@
         {
           "name": "Cloverly",
           "description": "API calculates the impact of common carbon-intensive activities in real time",
-          "url": "https://www.cloverly.com/carbon-offset-documentation",
+          "url": "https://docs.cloverly.com/",
           "category": "Environment",
           "auth": "`apiKey`",
           "https": true,
@@ -6023,7 +5867,7 @@
         {
           "name": "Alpaca",
           "description": "Realtime and historical market data on all US equities and ETFs",
-          "url": "https://alpaca.markets/docs/api-documentation/api-v2/market-data/alpaca-data-api-v2/",
+          "url": "https://docs.alpaca.markets/",
           "category": "Finance",
           "auth": "`apiKey`",
           "https": true,
@@ -6286,7 +6130,7 @@
         {
           "name": "Klarna",
           "description": "Klarna payment and shopping service",
-          "url": "https://docs.klarna.com/klarna-payments/api/payments-api/",
+          "url": "https://docs.klarna.com/",
           "category": "Finance",
           "auth": "`apiKey`",
           "https": true,
@@ -6673,18 +6517,6 @@
           "last_checked": "2025-09-08T16:47:43.521618"
         },
         {
-          "name": "Rustybeer",
-          "description": "Beer brewing tools",
-          "url": "https://rustybeer.herokuapp.com/",
-          "category": "Food & Drink",
-          "auth": "none",
-          "https": true,
-          "cors": "no",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.521645"
-        },
-        {
           "name": "Spoonacular",
           "description": "Recipes, Food Products, and Meal Planning",
           "url": "https://spoonacular.com/food-api",
@@ -6810,18 +6642,6 @@
       "name": "Games & Comics",
       "description": "APIs for games & comics related services",
       "apis": [
-        {
-          "name": "Age of Empires II",
-          "description": "Get information about Age of Empires II resources",
-          "url": "https://age-of-empires-2-api.herokuapp.com",
-          "category": "Games & Comics",
-          "auth": "none",
-          "https": true,
-          "cors": "no",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.521801"
-        },
         {
           "name": "AmiiboAPI",
           "description": "Nintendo Amiibo Information",
@@ -7171,18 +6991,6 @@
           "last_checked": "2025-09-08T16:47:43.522236"
         },
         {
-          "name": "Fun Facts",
-          "description": "Random Fun Facts",
-          "url": "https://asli-fun-fact-api.herokuapp.com/",
-          "category": "Games & Comics",
-          "auth": "none",
-          "https": true,
-          "cors": "yes",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.522248"
-        },
-        {
           "name": "FunTranslations",
           "description": "Translate Text into funny languages",
           "url": "https://api.funtranslations.com/",
@@ -7471,18 +7279,6 @@
           "last_checked": "2025-09-08T16:47:43.522537"
         },
         {
-          "name": "Mario Kart Tour",
-          "description": "API for Drivers, Karts, Gliders and Courses",
-          "url": "https://mario-kart-tour-api.herokuapp.com/",
-          "category": "Games & Comics",
-          "auth": "`OAuth`",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.522550"
-        },
-        {
           "name": "Marvel",
           "description": "Marvel Comics",
           "url": "https://developer.marvel.com",
@@ -7735,18 +7531,6 @@
           "last_checked": "2025-09-08T16:47:43.522838"
         },
         {
-          "name": "RPS 101",
-          "description": "Rock, Paper, Scissors with 101 objects",
-          "url": "https://rps101.pythonanywhere.com/api",
-          "category": "Games & Comics",
-          "auth": "none",
-          "https": true,
-          "cors": "yes",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.522851"
-        },
-        {
           "name": "RuneScape",
           "description": "RuneScape and OSRS RPGs information",
           "url": "https://runescape.wiki/w/Application_programming_interface",
@@ -7821,7 +7605,7 @@
         {
           "name": "TCGdex",
           "description": "Multi languages Pok\u00e9mon TCG Information",
-          "url": "https://www.tcgdex.net/docs",
+          "url": "https://tcgdex.dev/",
           "category": "Games & Comics",
           "auth": "none",
           "https": true,
@@ -8751,7 +8535,7 @@
         {
           "name": "Queimadas INPE",
           "description": "Access to heat focus data (probable wildfire)",
-          "url": "https://queimadas.dgi.inpe.br/queimadas/dados-abertos/",
+          "url": "https://terrabrasilis.dpi.inpe.br/queimadas/portal/",
           "category": "Geocoding",
           "auth": "none",
           "https": true,
@@ -9139,18 +8923,6 @@
           "last_checked": "2025-09-08T16:47:43.524292"
         },
         {
-          "name": "Code.gov",
-          "description": "The primary platform for Open Source and code sharing for the U.S. Federal Government",
-          "url": "https://code.gov",
-          "category": "Government",
-          "auth": "`apiKey`",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.524305"
-        },
-        {
           "name": "Colorado Information Marketplace",
           "description": "Colorado State Government Open Data",
           "url": "https://data.colorado.gov/",
@@ -9273,7 +9045,7 @@
         {
           "name": "Food Standards Agency",
           "description": "UK food hygiene rating data API",
-          "url": "http://ratings.food.gov.uk/open-data/en-GB",
+          "url": "https://ratings.food.gov.uk/open-data",
           "category": "Government",
           "auth": "none",
           "https": false,
@@ -9705,7 +9477,7 @@
         {
           "name": "Open Government, Portugal",
           "description": "Portugal Government Open Data",
-          "url": "https://dados.gov.pt/en/docapi/",
+          "url": "https://dados.gov.pt/pt/recursos/desenvolvimento/referencia-api",
           "category": "Government",
           "auth": "none",
           "https": true,
@@ -9753,7 +9525,7 @@
         {
           "name": "Open Government, Singapore",
           "description": "Singapore Government Open Data",
-          "url": "https://data.gov.sg/developer",
+          "url": "https://data.gov.sg/",
           "category": "Government",
           "auth": "none",
           "https": true,
@@ -9941,18 +9713,6 @@
           "popularity": 85,
           "status": "active",
           "last_checked": "2025-09-08T16:47:43.525207"
-        },
-        {
-          "name": "USA.gov",
-          "description": "Authoritative information on U.S. programs, events, services and more",
-          "url": "https://www.usa.gov/developer",
-          "category": "Government",
-          "auth": "`apiKey`",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.525220"
         },
         {
           "name": "USAspending.gov",
@@ -10385,18 +10145,6 @@
           "popularity": 85,
           "status": "active",
           "last_checked": "2025-09-08T16:47:43.525697"
-        },
-        {
-          "name": "Jobs2Careers",
-          "description": "Job aggregator",
-          "url": "http://api.jobs2careers.com/api/spec.pdf",
-          "category": "Jobs",
-          "auth": "`apiKey`",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.525718"
         },
         {
           "name": "Jooble",
@@ -10875,7 +10623,7 @@
         {
           "name": "TheAudioDB",
           "description": "Music",
-          "url": "https://www.theaudiodb.com/api_guide.php",
+          "url": "https://www.theaudiodb.com/free_music_api",
           "category": "Music",
           "auth": "`apiKey`",
           "https": true,
@@ -11319,7 +11067,7 @@
         {
           "name": "Nasdaq Data Link",
           "description": "Stock market data",
-          "url": "https://docs.data.nasdaq.com/",
+          "url": "https://data.nasdaq.com/tools/api",
           "category": "Open Data",
           "auth": "`apiKey`",
           "https": true,
@@ -11497,18 +11245,6 @@
           "last_checked": "2025-09-08T16:47:43.527200"
         },
         {
-          "name": "Warnely",
-          "description": "Composite travel-safety scores for 180 countries combining FCDO, US State, GPI, WGI, and live incidents (CC BY 4.0, OpenAPI 3.1)",
-          "url": "https://warnely.com/developers",
-          "category": "Open Data",
-          "auth": "none",
-          "https": true,
-          "cors": "yes",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2026-06-26T00:00:00.000000"
-        },
-        {
           "name": "Wikidata",
           "description": "Collaboratively edited knowledge base operated by the Wikimedia Foundation",
           "url": "https://www.wikidata.org/w/api.php?action=help",
@@ -11535,7 +11271,7 @@
         {
           "name": "Yelp",
           "description": "Find Local Business",
-          "url": "https://www.yelp.com/developers/documentation/v3",
+          "url": "https://docs.developer.yelp.com/",
           "category": "Open Data",
           "auth": "`OAuth`",
           "https": true,
@@ -11553,7 +11289,7 @@
         {
           "name": "Countly",
           "description": "Countly web analytics",
-          "url": "https://api.count.ly/reference",
+          "url": "https://api.count.ly/api",
           "category": "Open Source Projects",
           "auth": "none",
           "https": false,
@@ -11829,7 +11565,7 @@
         {
           "name": "kimiquotes",
           "description": "Team radio and interview quotes by Finnish F1 legend Kimi R\u00e4ikk\u00f6nen",
-          "url": "https://kimiquotes.herokuapp.com/doc",
+          "url": "https://kimiquotes.pages.dev/",
           "category": "Personality",
           "auth": "none",
           "https": true,
@@ -11885,18 +11621,6 @@
           "popularity": 85,
           "status": "active",
           "last_checked": "2025-09-08T16:47:43.527657"
-        },
-        {
-          "name": "quoteclear",
-          "description": "Ever-growing list of James Clear quotes from the 3-2-1 Newsletter",
-          "url": "https://quoteclear.web.app/",
-          "category": "Personality",
-          "auth": "none",
-          "https": true,
-          "cors": "yes",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.527671"
         },
         {
           "name": "Quotes on Design",
@@ -12081,7 +11805,7 @@
         {
           "name": "Duply",
           "description": "Generate, Edit, Scale and Manage Images and Videos Smarter & Faster",
-          "url": "https://duply.co/docs#getting-started-api",
+          "url": "https://duply.co/image-api",
           "category": "Photography",
           "auth": "`apiKey`",
           "https": true,
@@ -12173,18 +11897,6 @@
           "popularity": 85,
           "status": "active",
           "last_checked": "2025-09-08T16:47:43.528013"
-        },
-        {
-          "name": "Imsea",
-          "description": "Free image search",
-          "url": "https://imsea.herokuapp.com/",
-          "category": "Photography",
-          "auth": "none",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.528033"
         },
         {
           "name": "Lorem Picsum",
@@ -12375,7 +12087,7 @@
         {
           "name": "arXiv",
           "description": "Curated research-sharing platform: physics, mathematics, quantitative finance, and economics",
-          "url": "https://arxiv.org/help/api/user-manual",
+          "url": "https://info.arxiv.org/help/api/user-manual.html",
           "category": "Science & Math",
           "auth": "none",
           "https": true,
@@ -12565,18 +12277,6 @@
           "last_checked": "2025-09-08T16:47:43.528491"
         },
         {
-          "name": "Ocean Facts",
-          "description": "Facts pertaining to the physical science of Oceanography",
-          "url": "https://oceanfacts.herokuapp.com/",
-          "category": "Science & Math",
-          "auth": "none",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.528513"
-        },
-        {
           "name": "Open Notify",
           "description": "ISS astronauts, current location, etc",
           "url": "http://open-notify.org/Open-Notify-API/",
@@ -12719,18 +12419,6 @@
           "popularity": 85,
           "status": "active",
           "last_checked": "2025-09-08T16:47:43.528671"
-        },
-        {
-          "name": "xMath",
-          "description": "Random mathematical expressions",
-          "url": "https://x-math.herokuapp.com/",
-          "category": "Science & Math",
-          "auth": "none",
-          "https": true,
-          "cors": "yes",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.528682"
         }
       ]
     },
@@ -12811,18 +12499,6 @@
           "last_checked": "2025-09-08T16:47:43.528769"
         },
         {
-          "name": "Classify",
-          "description": "Encrypting & decrypting text messages",
-          "url": "https://classify-web.herokuapp.com/#/api",
-          "category": "Security",
-          "auth": "none",
-          "https": true,
-          "cors": "yes",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.528780"
-        },
-        {
           "name": "Complete Criminal Checks",
           "description": "Provides data of offenders from all U.S. States and Pureto Rico",
           "url": "https://completecriminalchecks.com/Developers",
@@ -12845,18 +12521,6 @@
           "popularity": 85,
           "status": "active",
           "last_checked": "2025-09-08T16:47:43.528804"
-        },
-        {
-          "name": "Dehash.lt",
-          "description": "Hash decryption MD5, SHA1, SHA3, SHA256, SHA384, SHA512",
-          "url": "https://github.com/Dehash-lt/api",
-          "category": "Security",
-          "auth": "none",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.528816"
         },
         {
           "name": "EmailRep",
@@ -12933,7 +12597,7 @@
         {
           "name": "GitGuardian",
           "description": "Scan files for secrets (API Keys, database credentials)",
-          "url": "https://api.gitguardian.com/doc",
+          "url": "https://api.gitguardian.com/docs",
           "category": "Security",
           "auth": "`apiKey`",
           "https": true,
@@ -12945,7 +12609,7 @@
         {
           "name": "GreyNoise",
           "description": "Query IPs in the GreyNoise dataset and retrieve a subset of the full IP context data",
-          "url": "https://docs.greynoise.io/reference/get_v3-community-ip",
+          "url": "https://docs.greynoise.io/reference",
           "category": "Security",
           "auth": "`apiKey`",
           "https": true,
@@ -13147,18 +12811,6 @@
           "last_checked": "2025-09-08T16:47:43.529124"
         },
         {
-          "name": "Threat Jammer",
-          "description": "Risk scoring service from curated threat intelligence data",
-          "url": "https://threatjammer.com/docs/index",
-          "category": "Security",
-          "auth": "`apiKey`",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.529136"
-        },
-        {
           "name": "UK Police",
           "description": "UK Police data",
           "url": "https://data.police.uk/docs/",
@@ -13211,18 +12863,6 @@
           "popularity": 85,
           "status": "active",
           "last_checked": "2025-09-08T16:47:43.529211"
-        },
-        {
-          "name": "Dummy Products",
-          "description": "An api to fetch dummy e-commerce products JSON data with placeholder images",
-          "url": "https://dummyproducts-api.herokuapp.com/",
-          "category": "Shopping",
-          "auth": "`apiKey`",
-          "https": true,
-          "cors": "yes",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.529225"
         },
         {
           "name": "eBay",
@@ -13385,18 +13025,6 @@
           "popularity": 85,
           "status": "active",
           "last_checked": "2025-09-08T16:47:43.529410"
-        },
-        {
-          "name": "aztro",
-          "description": "Daily horoscope info for yesterday, today, and tomorrow",
-          "url": "https://aztro.sameerkumar.website/",
-          "category": "Social",
-          "auth": "none",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.529423"
         },
         {
           "name": "Blogger",
@@ -13663,9 +13291,9 @@
           "last_checked": "2025-09-08T16:47:43.529688"
         },
         {
-          "name": "Revolt",
+          "name": "Stoat (formerly Revolt)",
           "description": "Revolt open source Discord alternative",
-          "url": "https://developers.revolt.chat/api/",
+          "url": "https://developers.stoat.chat/",
           "category": "Social",
           "auth": "`apiKey`",
           "https": true,
@@ -14075,18 +13703,6 @@
           "last_checked": "2025-09-08T16:47:43.530102"
         },
         {
-          "name": "Sport Data",
-          "description": "Get sports data from all over the world",
-          "url": "https://sportdataapi.com",
-          "category": "Sports & Fitness",
-          "auth": "`apiKey`",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.530112"
-        },
-        {
           "name": "Sportmonks Cricket",
           "description": "Live cricket score, player statistics and fantasy API",
           "url": "https://docs.sportmonks.com/cricket/",
@@ -14291,18 +13907,6 @@
           "last_checked": "2025-09-08T16:47:43.531097"
         },
         {
-          "name": "BlaBlaCar",
-          "description": "Search car sharing trips",
-          "url": "https://dev.blablacar.com",
-          "category": "Sports & Fitness",
-          "auth": "`apiKey`",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.531108"
-        },
-        {
           "name": "Boston MBTA Transit",
           "description": "Stations and predicted arrivals for MBTA",
           "url": "https://www.mbta.com/developers/v3-api",
@@ -14461,7 +14065,7 @@
         {
           "name": "OpenSky Network",
           "description": "Free real-time ADS-B aviation data",
-          "url": "https://opensky-network.org/apidoc/index.html",
+          "url": "https://opensky-network.org/data/api",
           "category": "Sports & Fitness",
           "auth": "none",
           "https": true,
@@ -14497,7 +14101,7 @@
         {
           "name": "Sabre for Developers",
           "description": "Travel Search - Limited usage",
-          "url": "https://developer.sabre.com/guides/travel-agency/quickstart/getting-started-in-travel",
+          "url": "https://developer.sabre.com/",
           "category": "Sports & Fitness",
           "auth": "`apiKey`",
           "https": true,
@@ -14641,7 +14245,7 @@
         {
           "name": "Transport for Denver, US",
           "description": "RTD",
-          "url": "http://www.rtd-denver.com/gtfs-developer-guide.shtml",
+          "url": "https://www.rtd-denver.com/open-records/open-spatial-information/gtfs",
           "category": "Sports & Fitness",
           "auth": "none",
           "https": false,
@@ -14665,7 +14269,7 @@
         {
           "name": "Transport for Germany",
           "description": "Deutsche Bahn (DB) API",
-          "url": "http://data.deutschebahn.com/dataset/api-fahrplan",
+          "url": "https://data.deutschebahn.com/opendata",
           "category": "Sports & Fitness",
           "auth": "`apiKey`",
           "https": false,
@@ -15161,30 +14765,6 @@
           "last_checked": "2025-09-08T16:47:43.530499"
         },
         {
-          "name": "Spanish random names",
-          "description": "Generate spanish names (with gender) randomly",
-          "url": "https://random-names-api.herokuapp.com/public",
-          "category": "Test Data",
-          "auth": "none",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.530513"
-        },
-        {
-          "name": "Spanish random words",
-          "description": "Generate spanish words randomly",
-          "url": "https://palabras-aleatorias-public-api.herokuapp.com",
-          "category": "Test Data",
-          "auth": "none",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.530526"
-        },
-        {
           "name": "This Person Does not Exist",
           "description": "Generates real-life faces of people who do not exist",
           "url": "https://thispersondoesnotexist.com",
@@ -15649,7 +15229,7 @@
         {
           "name": "owo",
           "description": "A simple link obfuscator/shortener",
-          "url": "https://owo.vc/api",
+          "url": "https://owo.vc/api.html",
           "category": "URL Shorteners",
           "auth": "none",
           "https": true,
@@ -15671,18 +15251,6 @@
           "last_checked": "2025-09-08T16:47:43.532008"
         },
         {
-          "name": "Short Link",
-          "description": "Short URLs support so many domains",
-          "url": "https://github.com/FayasNoushad/Short-Link-API",
-          "category": "URL Shorteners",
-          "auth": "none",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.532031"
-        },
-        {
           "name": "Shrtcode",
           "description": "URl Shortener with multiple Domains",
           "url": "https://shrtco.de/docs",
@@ -15693,18 +15261,6 @@
           "popularity": 85,
           "status": "active",
           "last_checked": "2025-09-08T16:47:43.532045"
-        },
-        {
-          "name": "Shrtlnk",
-          "description": "Simple and efficient short link creation",
-          "url": "https://shrtlnk.dev/developer",
-          "category": "URL Shorteners",
-          "auth": "`apiKey`",
-          "https": true,
-          "cors": "yes",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.532059"
         },
         {
           "name": "TinyURL",
@@ -15773,18 +15329,6 @@
           "last_checked": "2025-09-08T16:47:43.532245"
         },
         {
-          "name": "Catch The Show",
-          "description": "REST API for next-episode.net",
-          "url": "https://catchtheshow.herokuapp.com/api/documentation",
-          "category": "Video",
-          "auth": "none",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.532266"
-        },
-        {
           "name": "Czech Television",
           "description": "TV programme of Czech TV",
           "url": "http://www.ceskatelevize.cz/xml/tv-program/",
@@ -15847,7 +15391,7 @@
         {
           "name": "Harry Potter Charactes",
           "description": "Harry Potter Characters Data with with imagery",
-          "url": "https://hp-api.herokuapp.com/",
+          "url": "https://hp-api.onrender.com/",
           "category": "Video",
           "auth": "none",
           "https": true,
@@ -15905,18 +15449,6 @@
           "last_checked": "2025-09-08T16:47:43.532390"
         },
         {
-          "name": "Motivational Quotes",
-          "description": "Random Motivational Quotes",
-          "url": "https://nodejs-quoteapp.herokuapp.com/",
-          "category": "Video",
-          "auth": "none",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.532400"
-        },
-        {
           "name": "Movie Quote",
           "description": "Random Movie and Series Quotes",
           "url": "https://github.com/F4R4N/movie-quote/",
@@ -15943,7 +15475,7 @@
         {
           "name": "Owen Wilson Wow",
           "description": "API for actor Owen Wilson's \"wow\" exclamations in movies",
-          "url": "https://owen-wilson-wow-api.herokuapp.com",
+          "url": "https://owen-wilson-wow-api.onrender.com/",
           "category": "Video",
           "auth": "none",
           "https": true,
@@ -16095,18 +15627,6 @@
           "popularity": 85,
           "status": "active",
           "last_checked": "2025-09-08T16:47:43.532576"
-        },
-        {
-          "name": "TrailerAddict",
-          "description": "Easily embed trailers from TrailerAddict",
-          "url": "https://www.traileraddict.com/trailerapi",
-          "category": "Video",
-          "auth": "`apiKey`",
-          "https": false,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.532587"
         },
         {
           "name": "Trakt",
@@ -16379,18 +15899,6 @@
           "last_checked": "2025-09-08T16:47:43.532840"
         },
         {
-          "name": "Micro Weather",
-          "description": "Real time weather forecasts and historic data",
-          "url": "https://m3o.com/weather/api",
-          "category": "Weather",
-          "auth": "`apiKey`",
-          "https": true,
-          "cors": "unknown",
-          "popularity": 85,
-          "status": "active",
-          "last_checked": "2025-09-08T16:47:43.532851"
-        },
-        {
           "name": "ODWeather",
           "description": "Weather and weather webcams",
           "url": "http://api.oceandrivers.com/static/docs.html",
@@ -16586,7 +16094,7 @@
     }
   ],
   "metadata": {
-    "total_apis": 1364,
+    "total_apis": 1323,
     "last_updated": "2025-09-08T16:47:43.714978"
   }
 }

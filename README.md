@@ -71,14 +71,13 @@ The ultimate, self-updating collection of **free public REST APIs** for develope
 
 
 <a id="authentication"></a>
-### 🔐 Authentication ![7 APIs](https://img.shields.io/badge/7-APIs-brightgreen)
+### 🔐 Authentication ![6 APIs](https://img.shields.io/badge/6-APIs-brightgreen)
 APIs for authentication related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
 | :--- | :--- | :---: | :---: | :---: |
 | <a href="https://auth0.com" target="_blank">Auth0</a> | Easy to implement, adaptable authentication and authorization platform | `apiKey` | Yes | yes |
 | <a href="https://otp.dev/en/docs/" target="_blank">GetOTP</a> | Implement OTP flow quickly | `apiKey` | Yes | no |
-| <a href="https://m3o.com/user" target="_blank">Micro User Service</a> | User management and authentication | `apiKey` | Yes | no |
 | <a href="https://mojoauth.com" target="_blank">MojoAuth</a> | Secure and modern passwordless authentication platform | `apiKey` | Yes | yes |
 | <a href="https://sawolabs.com" target="_blank">SAWO Labs</a> | Simplify login and improve user experience by integrating passwordless authentication in your app | `apiKey` | Yes | yes |
 | <a href="https://stytch.com/" target="_blank">Stytch</a> | User infrastructure for modern applications | `apiKey` | Yes | no |
@@ -173,12 +172,12 @@ APIs for cloud storage related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="cryptocurrency"></a>
-### 💰 Cryptocurrency ![61 APIs](https://img.shields.io/badge/61-APIs-brightgreen)
+### 💰 Cryptocurrency ![58 APIs](https://img.shields.io/badge/58-APIs-brightgreen)
 APIs for cryptocurrency related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
 | :--- | :--- | :---: | :---: | :---: |
-| <a href="https://0x.org/api" target="_blank">0x</a> | API for querying token and pool stats across various liquidity pools | none | Yes | yes |
+| <a href="https://docs.0x.org/" target="_blank">0x</a> | API for querying token and pool stats across various liquidity pools | none | Yes | yes |
 | <a href="https://1inch.io/api/" target="_blank">1inch</a> | API for querying decentralize exchange | none | Yes | unknown |
 | <a href="https://docs.alchemy.com/alchemy/" target="_blank">Alchemy Ethereum</a> | Ethereum Node-as-a-Service Provider | `apiKey` | Yes | yes |
 | <a href="https://coinlayer.com" target="_blank">apilayer coinlayer</a> | Real-time Crypto Currency Exchange Rates | `apiKey` | Yes | unknown |
@@ -188,13 +187,12 @@ APIs for cryptocurrency related services
 | <a href="https://bitcoincharts.com/about/exchanges/" target="_blank">BitcoinCharts</a> | Financial and Technical Data related to the Bitcoin Network | none | Yes | unknown |
 | <a href="https://docs.bitfinex.com/docs" target="_blank">Bitfinex</a> | Cryptocurrency Trading Platform | `apiKey` | Yes | unknown |
 | <a href="https://www.bitmex.com/app/apiOverview" target="_blank">Bitmex</a> | Real-Time Cryptocurrency derivatives trading platform based in Hong Kong | `apiKey` | Yes | unknown |
-| <a href="https://bittrex.github.io/api/v3" target="_blank">Bittrex</a> | Next Generation Crypto Trading Platform | `apiKey` | Yes | unknown |
 | <a href="https://block.io/docs/basic" target="_blank">Block</a> | Bitcoin Payment, Wallet & Transaction Data | `apiKey` | Yes | unknown |
 | <a href="https://www.blockchain.com/api" target="_blank">Blockchain</a> | Bitcoin Payment, Wallet & Transaction Data | `apiKey` | Yes | unknown |
 | <a href="https://blockfrost.io/" target="_blank">blockfrost Cardano</a> | Interaction with the Cardano mainnet and several testnets | `apiKey` | Yes | unknown |
 | <a href="https://bravenewcoin.com/developers" target="_blank">Brave NewCoin</a> | Real-time and historic crypto data from more than 200+ exchanges | `apiKey` | Yes | unknown |
 | <a href="https://docs.btcturk.com/" target="_blank">BtcTurk</a> | Real-time cryptocurrency data, graphs and API that allows buy&sell | `apiKey` | Yes | yes |
-| <a href="https://bybit-exchange.github.io/docs/linear/#t-introduction" target="_blank">Bybit</a> | Cryptocurrency data feed and algorithmic trading | `apiKey` | Yes | unknown |
+| <a href="https://bybit-exchange.github.io/docs/v5/intro" target="_blank">Bybit</a> | Cryptocurrency data feed and algorithmic trading | `apiKey` | Yes | unknown |
 | <a href="https://docs.coinapi.io/" target="_blank">CoinAPI</a> | All Currency Exchanges integrate under a single api | `apiKey` | Yes | no |
 | <a href="https://developers.coinbase.com" target="_blank">Coinbase</a> | Bitcoin, Bitcoin Cash, Litecoin and Ethereum Prices | `apiKey` | Yes | unknown |
 | <a href="https://docs.pro.coinbase.com/#api" target="_blank">Coinbase Pro</a> | Cryptocurrency Trading Platform | `apiKey` | Yes | unknown |
@@ -202,7 +200,6 @@ APIs for cryptocurrency related services
 | <a href="https://docs.coindcx.com/" target="_blank">CoinDCX</a> | Cryptocurrency Trading Platform | `apiKey` | Yes | unknown |
 | <a href="http://www.coingecko.com/api" target="_blank">CoinGecko</a> | Cryptocurrency Price, Market, and Developer/Social Data | none | Yes | yes |
 | <a href="https://coinigy.docs.apiary.io" target="_blank">Coinigy</a> | Interacting with Coinigy Accounts and Exchange Directly | `apiKey` | Yes | unknown |
-| <a href="https://coinlib.io/apidocs" target="_blank">Coinlib</a> | Crypto Currency Prices | `apiKey` | Yes | unknown |
 | <a href="https://www.coinlore.com/cryptocurrency-data-api" target="_blank">Coinlore</a> | Cryptocurrencies prices, volume and more | none | Yes | unknown |
 | <a href="https://coinmarketcap.com/api/" target="_blank">CoinMarketCap</a> | Cryptocurrencies Prices | `apiKey` | Yes | unknown |
 | <a href="https://api.coinpaprika.com" target="_blank">Coinpaprika</a> | Cryptocurrencies prices, volume and more | none | Yes | yes |
@@ -225,7 +222,6 @@ APIs for cryptocurrency related services
 | <a href="https://infura.io/product/ethereum" target="_blank">INFURA Ethereum</a> | Interaction with the Ethereum mainnet and several testnets | `apiKey` | Yes | yes |
 | <a href="https://docs.kraken.com/rest/" target="_blank">Kraken</a> | Cryptocurrencies Exchange | `apiKey` | Yes | unknown |
 | <a href="https://docs.kucoin.com/" target="_blank">KuCoin</a> | Cryptocurrency Trading Platform | `apiKey` | Yes | unknown |
-| <a href="https://localbitcoins.com/api-docs/" target="_blank">Localbitcoins</a> | P2P platform to buy and sell Bitcoins | none | Yes | unknown |
 | <a href="https://mempool.space/api" target="_blank">Mempool</a> | Bitcoin API Service focusing on the transaction fee | none | Yes | no |
 | <a href="https://www.mercadobitcoin.com.br/api-doc/" target="_blank">MercadoBitcoin</a> | Brazilian Cryptocurrency Information | none | Yes | unknown |
 | <a href="https://messari.io/api" target="_blank">Messari</a> | Provides API endpoints for thousands of crypto assets | none | Yes | unknown |
@@ -265,7 +261,7 @@ APIs for currency exchange related services
 | <a href="https://www.frankfurter.app/docs" target="_blank">Frankfurter</a> | Exchange rates, currency conversion and time series | none | Yes | yes |
 | <a href="https://freeforexapi.com/Home/Api" target="_blank">FreeForexAPI</a> | Real-time foreign exchange rates for major currency pairs | none | Yes | no |
 | <a href="http://api.nbp.pl/en.html" target="_blank">National Bank of Poland</a> | A collection of currency exchange rates (data in XML and JSON) | none | Yes | yes |
-| <a href="https://www.vatcomply.com/documentation" target="_blank">VATComply.com</a> | Exchange rates, geolocation and VAT number validation | none | Yes | yes |
+| <a href="https://www.vatcomply.com/" target="_blank">VATComply.com</a> | Exchange rates, geolocation and VAT number validation | none | Yes | yes |
 
 
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
@@ -291,7 +287,7 @@ APIs for data validation related services
 ### 👨‍💻 Development ![100 APIs](https://img.shields.io/badge/100-APIs-brightgreen)
 APIs for development related services
 
-*Note: Showing 100 of 274 APIs in this category.*
+*Note: Showing 100 of 266 APIs in this category.*
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
 | :--- | :--- | :---: | :---: | :---: |
@@ -320,7 +316,6 @@ APIs for development related services
 | <a href="http://shibe.online/" target="_blank">Shibe.Online</a> | Random pictures of Shiba Inu, cats or birds | none | Yes | yes |
 | <a href="https://thedogapi.com/" target="_blank">The Dog</a> | A public service all about Dogs, free to use when making your fancy new App, Website or Service | `apiKey` | Yes | no |
 | <a href="https://xeno-canto.org/explore/api" target="_blank">xeno-canto</a> | Bird recordings | none | Yes | unknown |
-| <a href="https://zoo-animal-api.herokuapp.com/" target="_blank">Zoo Animals</a> | Facts and pictures of zoo animals | none | Yes | yes |
 | <a href="https://aniapi.com/docs/" target="_blank">AniAPI</a> | Anime discovery, streaming & syncing with trackers | `OAuth` | Yes | yes |
 | <a href="https://wiki.anidb.net/HTTP_API_Definition" target="_blank">AniDB</a> | Anime Database | `apiKey` | No | unknown |
 | <a href="https://github.com/AniList/ApiV2-GraphQL-Docs" target="_blank">AniList</a> | Anime discovery & tracking | `OAuth` | Yes | unknown |
@@ -336,9 +331,9 @@ APIs for development related services
 | <a href="https://myanimelist.net/clubs.php?cid=13727" target="_blank">MyAnimeList</a> | Anime and Manga Database and Community | `OAuth` | Yes | unknown |
 | <a href="https://docs.nekos.best" target="_blank">NekosBest</a> | Neko Images & Anime roleplaying GIFs | none | Yes | yes |
 | <a href="https://shikimori.one/api/doc" target="_blank">Shikimori</a> | Anime discovery, tracking, forum, rates | `OAuth` | Yes | unknown |
-| <a href="https://ghibliapi.herokuapp.com" target="_blank">Studio Ghibli</a> | Resources from Studio Ghibli films | none | Yes | yes |
+| <a href="https://ghibliapi.vercel.app/" target="_blank">Studio Ghibli</a> | Resources from Studio Ghibli films | none | Yes | yes |
 | <a href="https://soruly.github.io/trace.moe-api/#/" target="_blank">Trace Moe</a> | A useful tool to get the exact scene of an anime from a screenshot | none | Yes | no |
-| <a href="https://waifu.im/docs" target="_blank">Waifu.im</a> | Get waifu pictures from an archive of over 4000 images and multiple tags | none | Yes | yes |
+| <a href="https://waifu.im/" target="_blank">Waifu.im</a> | Get waifu pictures from an archive of over 4000 images and multiple tags | none | Yes | yes |
 | <a href="https://waifu.pics/docs" target="_blank">Waifu.pics</a> | Image sharing platform for anime images | none | Yes | no |
 | <a href="https://docs.abuseipdb.com/" target="_blank">AbuseIPDB</a> | IP/domain/URL reputation | `apiKey` | Yes | unknown |
 | <a href="https://otx.alienvault.com/api" target="_blank">AlienVault Open Threat Exchange (OTX)</a> | IP/domain/URL reputation | `apiKey` | Yes | unknown |
@@ -347,12 +342,11 @@ APIs for development related services
 | <a href="https://maldatabase.com/api-doc.html" target="_blank">MalDatabase</a> | Provide malware datasets and threat intelligence feeds | `apiKey` | Yes | unknown |
 | <a href="https://malshare.com/doc.php" target="_blank">MalShare</a> | Malware Archive / file sourcing | `apiKey` | Yes | no |
 | <a href="https://bazaar.abuse.ch/api/" target="_blank">MalwareBazaar</a> | Collect and share malware samples | `apiKey` | Yes | unknown |
-| <a href="https://metacert.com/" target="_blank">Metacert</a> | Metacert Link Flagging | `apiKey` | Yes | unknown |
 | <a href="https://rapidapi.com/Amiichu/api/exerra-phishing-check/" target="_blank">NoPhishy</a> | Check links to see if they're known phishing attempts | `apiKey` | Yes | yes |
 | <a href="https://docs.scanii.com/" target="_blank">Scanii</a> | Simple REST API that can scan submitted documents/files for the presence of threats | `apiKey` | Yes | yes |
 | <a href="https://urlhaus-api.abuse.ch/" target="_blank">URLhaus</a> | Bulk queries and Download Malware Samples | none | Yes | yes |
 | <a href="https://urlscan.io/about-api/" target="_blank">URLScan.io</a> | Scan and Analyse URLs | `apiKey` | Yes | unknown |
-| <a href="https://www.virustotal.com/en/documentation/public-api/" target="_blank">VirusTotal</a> | VirusTotal File/URL Analysis | `apiKey` | Yes | unknown |
+| <a href="https://docs.virustotal.com/reference/overview" target="_blank">VirusTotal</a> | VirusTotal File/URL Analysis | `apiKey` | Yes | unknown |
 | <a href="https://support.mywot.com/hc/en-us/sections/360004477734-API-" target="_blank">Web of Trust</a> | IP/domain/URL reputation | `apiKey` | Yes | unknown |
 | <a href="https://api.amethyste.moe/" target="_blank">Améthyste</a> | Generate images for Discord users | `apiKey` | Yes | unknown |
 | <a href="https://api.artic.edu/docs/" target="_blank">Art Institute of Chicago</a> | Art | none | Yes | yes |
@@ -373,9 +367,8 @@ APIs for development related services
 | <a href="http://api.thenounproject.com/index.html" target="_blank">Noun Project</a> | Icons | `OAuth` | No | unknown |
 | <a href="https://php-noise.com/" target="_blank">PHP-Noise</a> | Noise Background Image Generator | none | Yes | yes |
 | <a href="https://pixelencounter.com/api" target="_blank">Pixel Encounter</a> | SVG Icon Generator | none | Yes | no |
-| <a href="https://data.rijksmuseum.nl/object-metadata/api/" target="_blank">Rijksmuseum</a> | RijksMuseum Data | `apiKey` | Yes | unknown |
+| <a href="https://data.rijksmuseum.nl/docs/" target="_blank">Rijksmuseum</a> | RijksMuseum Data | `apiKey` | Yes | unknown |
 | <a href="https://wordcloudapi.com/" target="_blank">Word Cloud</a> | Easily create word clouds | `apiKey` | Yes | unknown |
-| <a href="https://x-colors.herokuapp.com/" target="_blank">xColors</a> | Generate & convert colors | none | Yes | yes |
 | <a href="https://docs.bhagavadgitaapi.in" target="_blank">Bhagavad Gita</a> | Open Source Shrimad Bhagavad Gita API including 21+ authors translation in Sanskrit/English/Hindi | `apiKey` | Yes | yes |
 | <a href="https://gita-api.vercel.app" target="_blank">Bhagavad Gita telugu</a> | Bhagavad Gita API in telugu and odia languages | none | Yes | yes |
 | <a href="https://bible-api.com/" target="_blank">Bible-api</a> | Free Bible API with multiple languages | none | Yes | yes |
@@ -383,7 +376,6 @@ APIs for development related services
 | <a href="https://github.com/CrossRef/rest-api-doc" target="_blank">Crossref Metadata Search</a> | Books & Articles Metadata | none | Yes | unknown |
 | <a href="https://api.ganjoor.net" target="_blank">Ganjoor</a> | Classic Persian poetry works including access to related manuscripts, recitations and music tracks | `OAuth` | Yes | yes |
 | <a href="https://developers.google.com/books/" target="_blank">Google Books</a> | Books | `OAuth` | Yes | unknown |
-| <a href="https://github.com/GurbaniNow/api" target="_blank">GurbaniNow</a> | Fast and Accurate Gurbani RESTful API | none | Yes | unknown |
 | <a href="https://gutendex.com/" target="_blank">Gutendex</a> | Web-API for fetching data from Project Gutenberg Books Library | none | Yes | unknown |
 | <a href="https://openlibrary.org/developers/api" target="_blank">Open Library</a> | Books, book covers and related data | none | Yes | no |
 | <a href="http://www.penguinrandomhouse.biz/webservices/rest/" target="_blank">Penguin Publishing</a> | Books, book covers and related data | none | Yes | yes |
@@ -391,10 +383,14 @@ APIs for development related services
 | <a href="https://quran.api-docs.io/" target="_blank">Quran</a> | RESTful Quran API with multiple languages | none | Yes | yes |
 | <a href="https://alquran.cloud/api" target="_blank">Quran Cloud</a> | A RESTful Quran API to retrieve an Ayah, Surah, Juz or the entire Holy Quran | none | Yes | yes |
 | <a href="https://github.com/fawazahmed0/quran-api#readme" target="_blank">Quran-api</a> | Free Quran API Service with 90+ different languages and 400+ translations | none | Yes | yes |
-| <a href="https://aninditabasu.github.io/indica/html/rv.html" target="_blank">Rig Veda</a> | Gods and poets, their categories, and the verse meters, with the mandal and sukta number | none | Yes | unknown |
+| <a href="https://aninditabasu.github.io/indica/topics/about_rv.html" target="_blank">Rig Veda</a> | Gods and poets, their categories, and the verse meters, with the mandal and sukta number | none | Yes | unknown |
 | <a href="https://docs.api.bible" target="_blank">The Bible</a> | Everything you need from the Bible in one discoverable place | `apiKey` | Yes | unknown |
 | <a href="https://api-thirukkural.web.app/" target="_blank">Thirukkural</a> | 1330 Thirukkural poems and explanation in Tamil and English | none | Yes | yes |
-| <a href="https://aninditabasu.github.io/indica/html/vs.html" target="_blank">Vedic Society</a> | Descriptions of all nouns (names, places, animals, things) from vedic literature | none | Yes | unknown |
+| <a href="https://aninditabasu.github.io/indica/topics/about_vs.html" target="_blank">Vedic Society</a> | Descriptions of all nouns (names, places, animals, things) from vedic literature | none | Yes | unknown |
+| <a href="https://wizard-world-api.herokuapp.com/swagger/index.html" target="_blank">Wizard World</a> | Get information from the Harry Potter universe | none | Yes | yes |
+| <a href="https://wolnelektury.pl/api/" target="_blank">Wolne Lektury</a> | API for obtaining information about e-books available on the WolneLektury.pl website | none | Yes | unknown |
+| <a href="https://docs.microsoft.com/en-us/rest/api/resourcehealth" target="_blank">Azure DevOps Health</a> | Resource health helps you diagnose and get support when an Azure issue impacts your resources | `apiKey` | No | no |
+| <a href="https://api-docs.bitrise.io/" target="_blank">Bitrise</a> | Build tool and processes integrations to create efficient development pipelines | `apiKey` | Yes | unknown |
 
 
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
@@ -420,7 +416,7 @@ APIs for email related services
 | <a href="https://www.mailcheck.ai/#documentation" target="_blank">MailCheck.ai</a> | Prevent users to sign up with temporary email addresses | none | Yes | unknown |
 | <a href="https://mailtrap.docs.apiary.io/#" target="_blank">Mailtrap</a> | A service for the safe testing of emails sent from the development and staging environments | `apiKey` | Yes | unknown |
 | <a href="https://docs.sendgrid.com/api-reference/" target="_blank">Sendgrid</a> | A cloud-based SMTP provider that allows you to send emails without having to maintain email servers | `apiKey` | Yes | unknown |
-| <a href="https://developers.sendinblue.com/docs" target="_blank">Sendinblue</a> | A service that provides solutions relating to marketing and/or transactional email and/or SMS | `apiKey` | Yes | unknown |
+| <a href="https://developers.brevo.com/docs/getting-started" target="_blank">Brevo (formerly Sendinblue)</a> | A service that provides solutions relating to marketing and/or transactional email and/or SMS | `apiKey` | Yes | unknown |
 | <a href="https://verifier.meetchopra.com/docs#/" target="_blank">Verifier</a> | Verifies that a given email is real | `apiKey` | Yes | yes |
 
 
@@ -435,7 +431,7 @@ APIs for environment related services
 | <a href="https://docs.breezometer.com/api-documentation/pollen-api/v2/" target="_blank">BreezoMeter Pollen</a> | Daily Forecast pollen conditions data for a specific location | `apiKey` | Yes | unknown |
 | <a href="https://docs.carboninterface.com/" target="_blank">Carbon Interface</a> | API to calculate carbon (C02) emissions estimates for common C02 emitting activities | `apiKey` | Yes | yes |
 | <a href="https://docs.climatiq.io" target="_blank">Climatiq</a> | Calculate the environmental footprint created by a broad range of emission-generating activities | `apiKey` | Yes | yes |
-| <a href="https://www.cloverly.com/carbon-offset-documentation" target="_blank">Cloverly</a> | API calculates the impact of common carbon-intensive activities in real time | `apiKey` | Yes | unknown |
+| <a href="https://docs.cloverly.com/" target="_blank">Cloverly</a> | API calculates the impact of common carbon-intensive activities in real time | `apiKey` | Yes | unknown |
 | <a href="https://co2offset.io/api.html" target="_blank">CO2 Offset</a> | API calculates and validates the carbon footprint | none | Yes | unknown |
 | <a href="https://www.energidataservice.dk/" target="_blank">Danish data service Energi</a> | Open energy data from Energinet to society | none | Yes | unknown |
 | <a href="https://gruenstromindex.de/" target="_blank">GrünstromIndex</a> | Green Power Index for Germany (Grünstromindex/GSI) | none | No | yes |
@@ -460,7 +456,7 @@ APIs for finance related services
 | <a href="https://aikstockdata.com" target="_blank">AI K-Stock Data</a> | Korean equities (KOSPI/KOSDAQ/KONEX) T+1 confirmed closes, DART disclosure timestamps and quarterly earnings, free API and remote MCP (not real-time) | none | Yes | yes |
 | <a href="https://www.abstractapi.com/vat-validation-rates-api" target="_blank">VAT Validation</a> | Validate VAT numbers and calculate VAT rates | `apiKey` | Yes | yes |
 | <a href="https://aletheiaapi.com/" target="_blank">Aletheia</a> | Insider trading data, earnings call analysis, financial statements, and more | `apiKey` | Yes | yes |
-| <a href="https://alpaca.markets/docs/api-documentation/api-v2/market-data/alpaca-data-api-v2/" target="_blank">Alpaca</a> | Realtime and historical market data on all US equities and ETFs | `apiKey` | Yes | yes |
+| <a href="https://docs.alpaca.markets/" target="_blank">Alpaca</a> | Realtime and historical market data on all US equities and ETFs | `apiKey` | Yes | yes |
 | <a href="https://www.alphavantage.co/" target="_blank">Alpha Vantage</a> | Realtime and historical stock data | `apiKey` | Yes | unknown |
 | <a href="https://marketstack.com/" target="_blank">apilayer marketstack</a> | Real-Time, Intraday & Historical Market Data API | `apiKey` | Yes | unknown |
 | <a href="https://developers.bb.com.br/home" target="_blank">Banco do Brasil</a> | All Banco do Brasil financial transaction APIs | `OAuth` | Yes | yes |
@@ -482,7 +478,7 @@ APIs for finance related services
 | <a href="https://labs.ig.com/gettingstarted" target="_blank">IG</a> | Spreadbetting and CFD Market Data | `apiKey` | Yes | unknown |
 | <a href="https://www.mfapi.in/" target="_blank">Indian Mutual Fund</a> | Get complete history of India Mutual Funds Data | none | Yes | unknown |
 | <a href="https://intrinio.com/" target="_blank">Intrinio</a> | A wide selection of financial data feeds | `apiKey` | Yes | unknown |
-| <a href="https://docs.klarna.com/klarna-payments/api/payments-api/" target="_blank">Klarna</a> | Klarna payment and shopping service | `apiKey` | Yes | unknown |
+| <a href="https://docs.klarna.com/" target="_blank">Klarna</a> | Klarna payment and shopping service | `apiKey` | Yes | unknown |
 | <a href="https://www.mercadopago.com.br/developers/es/reference" target="_blank">MercadoPago</a> | Mercado Pago API reference - all the information you need to develop your integrations | `apiKey` | Yes | unknown |
 | <a href="https://mono.co/" target="_blank">Mono</a> | Connect with users’ bank accounts and access transaction data in Africa | `apiKey` | Yes | unknown |
 | <a href="https://docs.moov.io/api/" target="_blank">Moov</a> | The Moov API makes it simple for platforms to send, receive, and store money | `apiKey` | Yes | unknown |
@@ -509,7 +505,7 @@ APIs for finance related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="food--drink"></a>
-### 🍽️ Food & Drink ![21 APIs](https://img.shields.io/badge/21-APIs-brightgreen)
+### 🍽️ Food & Drink ![20 APIs](https://img.shields.io/badge/20-APIs-brightgreen)
 APIs for food & drink related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -524,7 +520,6 @@ APIs for food & drink related services
 | <a href="https://developer.kroger.com/reference" target="_blank">Kroger</a> | Supermarket Data | `apiKey` | Yes | unknown |
 | <a href="https://www.openbrewerydb.org" target="_blank">Open Brewery DB</a> | Breweries, Cideries and Craft Beer Bottle Shops | none | Yes | yes |
 | <a href="https://world.openfoodfacts.org/data" target="_blank">Open Food Facts</a> | Food Products Database | none | Yes | unknown |
-| <a href="https://rustybeer.herokuapp.com/" target="_blank">Rustybeer</a> | Beer brewing tools | none | Yes | no |
 | <a href="https://spoonacular.com/food-api" target="_blank">Spoonacular</a> | Recipes, Food Products, and Meal Planning | `apiKey` | Yes | unknown |
 | <a href="https://github.com/evz/tacofancy-api" target="_blank">TacoFancy</a> | Community-driven taco database | none | No | unknown |
 | <a href="https://rapidapi.com/apidojo/api/tasty/" target="_blank">Tasty</a> | API to query data about recipe, plan, ingredients | `apiKey` | Yes | unknown |
@@ -540,12 +535,11 @@ APIs for food & drink related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="games--comics"></a>
-### 🎮 Games & Comics ![94 APIs](https://img.shields.io/badge/94-APIs-brightgreen)
+### 🎮 Games & Comics ![90 APIs](https://img.shields.io/badge/90-APIs-brightgreen)
 APIs for games & comics related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
 | :--- | :--- | :---: | :---: | :---: |
-| <a href="https://age-of-empires-2-api.herokuapp.com" target="_blank">Age of Empires II</a> | Get information about Age of Empires II resources | none | Yes | no |
 | <a href="https://amiiboapi.com/" target="_blank">AmiiboAPI</a> | Nintendo Amiibo Information | none | Yes | yes |
 | <a href="http://acnhapi.com/" target="_blank">Animal Crossing: New Horizons</a> | API for critters, fossils, art, music, furniture and villagers | none | Yes | unknown |
 | <a href="https://github.com/didadadida93/autochess-vng-api" target="_blank">Autochess VNG</a> | Rest Api for Autochess VNG | none | Yes | yes |
@@ -575,7 +569,6 @@ APIs for games & comics related services
 | <a href="https://xivapi.com/" target="_blank">Final Fantasy XIV</a> | Final Fantasy XIV Game data API | none | Yes | yes |
 | <a href="https://fortnitetracker.com/site-api" target="_blank">Fortnite</a> | Fortnite Stats | `apiKey` | Yes | unknown |
 | <a href="https://www.freetogame.com/api-doc" target="_blank">FreeToGame</a> | Free-To-Play Games Database | none | Yes | yes |
-| <a href="https://asli-fun-fact-api.herokuapp.com/" target="_blank">Fun Facts</a> | Random Fun Facts | none | Yes | yes |
 | <a href="https://api.funtranslations.com/" target="_blank">FunTranslations</a> | Translate Text into funny languages | none | Yes | yes |
 | <a href="https://www.gamerpower.com/api-read" target="_blank">GamerPower</a> | Game Giveaways Tracker | none | Yes | yes |
 | <a href="https://gdbrowser.com/api" target="_blank">GDBrowser</a> | Easy way to use the Geometry Dash Servers | none | Yes | unknown |
@@ -600,7 +593,6 @@ APIs for games & comics related services
 | <a href="http://jservice.io" target="_blank">Jservice</a> | Jeopardy Question Database | none | No | unknown |
 | <a href="https://lichess.org/api" target="_blank">Lichess</a> | Access to all data of users, games, puzzles and etc on Lichess | `OAuth` | Yes | unknown |
 | <a href="http://magicthegathering.io/" target="_blank">Magic The Gathering</a> | Magic The Gathering Game Information | none | No | unknown |
-| <a href="https://mario-kart-tour-api.herokuapp.com/" target="_blank">Mario Kart Tour</a> | API for Drivers, Karts, Gliders and Courses | `OAuth` | Yes | unknown |
 | <a href="https://developer.marvel.com" target="_blank">Marvel</a> | Marvel Comics | `apiKey` | Yes | unknown |
 | <a href="https://api.mcsrvstat.us" target="_blank">Minecraft Server Status</a> | API to get Information about a Minecraft Server | none | Yes | no |
 | <a href="https://www.mmobomb.com/api" target="_blank">MMO Games</a> | MMO Games Database, News and Giveaways | none | Yes | no |
@@ -622,14 +614,13 @@ APIs for games & comics related services
 | <a href="https://rawg.io/apidocs" target="_blank">RAWG.io</a> | 500,000+ games for 50 platforms including mobiles | `apiKey` | Yes | unknown |
 | <a href="https://rickandmortyapi.com" target="_blank">Rick and Morty</a> | All the Rick and Morty information, including images | none | Yes | yes |
 | <a href="https://developer.riotgames.com/" target="_blank">Riot Games</a> | League of Legends Game Information | `apiKey` | Yes | unknown |
-| <a href="https://rps101.pythonanywhere.com/api" target="_blank">RPS 101</a> | Rock, Paper, Scissors with 101 objects | none | Yes | yes |
 | <a href="https://runescape.wiki/w/Application_programming_interface" target="_blank">RuneScape</a> | RuneScape and OSRS RPGs information | none | Yes | no |
 | <a href="https://github.com/JessVel/sakura-card-captor-api" target="_blank">Sakura CardCaptor</a> | Sakura CardCaptor Cards Information | none | Yes | unknown |
 | <a href="https://scryfall.com/docs/api" target="_blank">Scryfall</a> | Magic: The Gathering database | none | Yes | yes |
 | <a href="https://spacetraders.io?rel=pub-apis" target="_blank">SpaceTradersAPI</a> | A playable inter-galactic space trading MMOAPI | `OAuth` | Yes | yes |
 | <a href="https://steamapi.xpaw.me/" target="_blank">Steam</a> | Steam Web API documentation | `apiKey` | Yes | no |
 | <a href="https://superheroapi.com" target="_blank">SuperHeroes</a> | All SuperHeroes and Villains data from all universes under a single API | `apiKey` | Yes | unknown |
-| <a href="https://www.tcgdex.net/docs" target="_blank">TCGdex</a> | Multi languages Pokémon TCG Information | none | Yes | yes |
+| <a href="https://tcgdex.dev/" target="_blank">TCGdex</a> | Multi languages Pokémon TCG Information | none | Yes | yes |
 | <a href="https://docs.tebex.io/plugin/" target="_blank">Tebex</a> | Tebex API for information about game purchases | `X-Mashape-Key` | Yes | no |
 | <a href="https://tetr.io/about/api/" target="_blank">TETR.IO</a> | TETR.IO Tetra Channel API | none | Yes | unknown |
 | <a href="https://www.tronalddump.io/" target="_blank">Tronald Dump</a> | The dumbest things Donald Trump has ever said | none | Yes | unknown |
@@ -716,7 +707,7 @@ APIs for geocoding related services
 | <a href="https://postali.app/api" target="_blank">Postali</a> | Mexico Zip Codes API | none | Yes | yes |
 | <a href="http://api.postcodedata.nl/v1/postcode/?postcode=1211EP&streetnumber=60&ref=domeinnaam.nl&type=json" target="_blank">PostcodeData.nl</a> | Provide geolocation data based on postcode for Dutch addresses | none | No | unknown |
 | <a href="https://postcodes.io" target="_blank">Postcodes.io</a> | Postcode lookup & Geolocation for the UK | none | Yes | yes |
-| <a href="https://queimadas.dgi.inpe.br/queimadas/dados-abertos/" target="_blank">Queimadas INPE</a> | Access to heat focus data (probable wildfire) | none | Yes | unknown |
+| <a href="https://terrabrasilis.dpi.inpe.br/queimadas/portal/" target="_blank">Queimadas INPE</a> | Access to heat focus data (probable wildfire) | none | Yes | unknown |
 | <a href="https://restcountries.com" target="_blank">REST Countries</a> | Get information about countries via a RESTful API | none | Yes | yes |
 | <a href="https://www.roadgoat.com/business/cities-api" target="_blank">RoadGoat Cities</a> | Cities content & photos API | `apiKey` | Yes | no |
 | <a href="https://rapidapi.com/victorkarangwa4/api/rwanda" target="_blank">Rwanda Locations</a> | Rwanda Provences, Districts, Cities, Capital City, Sector, cells, villages and streets | none | Yes | unknown |
@@ -737,7 +728,7 @@ APIs for geocoding related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="government"></a>
-### 🏛️ Government ![85 APIs](https://img.shields.io/badge/85-APIs-brightgreen)
+### 🏛️ Government ![83 APIs](https://img.shields.io/badge/83-APIs-brightgreen)
 APIs for government related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -758,7 +749,6 @@ APIs for government related services
 | <a href="https://opendata.cityofnewyork.us/" target="_blank">City, New York Open Data</a> | New York (US) City Open Data | none | Yes | unknown |
 | <a href="http://opendata.praha.eu/en" target="_blank">City, Prague Open Data</a> | Prague(CZ) City Open Data | none | No | unknown |
 | <a href="https://open.toronto.ca/" target="_blank">City, Toronto Open Data</a> | Toronto (CA) City Open Data | none | Yes | yes |
-| <a href="https://code.gov" target="_blank">Code.gov</a> | The primary platform for Open Source and code sharing for the U.S. Federal Government | `apiKey` | Yes | unknown |
 | <a href="https://data.colorado.gov/" target="_blank">Colorado Information Marketplace</a> | Colorado State Government Open Data | none | Yes | unknown |
 | <a href="https://datausa.io/about/api/" target="_blank">Data USA</a> | US Public Data | none | Yes | unknown |
 | <a href="https://api.data.gov/" target="_blank">Data.gov</a> | US Government Data | `apiKey` | Yes | unknown |
@@ -769,7 +759,7 @@ APIs for government related services
 | <a href="https://www.fbi.gov/wanted/api" target="_blank">FBI Wanted</a> | Access information on the FBI Wanted program | none | Yes | unknown |
 | <a href="https://api.open.fec.gov/developers/" target="_blank">FEC</a> | Information on campaign donations in federal elections | `apiKey` | Yes | unknown |
 | <a href="https://www.federalregister.gov/reader-aids/developer-resources/rest-api" target="_blank">Federal Register</a> | The Daily Journal of the United States Government | none | Yes | unknown |
-| <a href="http://ratings.food.gov.uk/open-data/en-GB" target="_blank">Food Standards Agency</a> | UK food hygiene rating data API | none | No | unknown |
+| <a href="https://ratings.food.gov.uk/open-data" target="_blank">Food Standards Agency</a> | UK food hygiene rating data API | none | No | unknown |
 | <a href="https://www.thegazette.co.uk/data" target="_blank">Gazette Data, UK</a> | UK official public record API | `OAuth` | Yes | unknown |
 | <a href="https://www.gunpolicy.org/api" target="_blank">Gun Policy</a> | International firearm injury prevention and policy | `apiKey` | Yes | unknown |
 | <a href="https://www.huduser.gov/portal/dataset/fmr-api.html" target="_blank">HUD Fair Market Rents & Income Limits</a> | Official US HUD Fair Market Rents and Income Limits by county and metro area | apiKey | Yes | unknown |
@@ -805,11 +795,11 @@ APIs for government related services
 | <a href="https://data.norge.no/dataservices" target="_blank">Open Government, Norway</a> | Norwegian Government Open Data | none | Yes | yes |
 | <a href="https://www.datosabiertos.gob.pe/" target="_blank">Open Government, Peru</a> | Peru Government Open Data | none | Yes | unknown |
 | <a href="https://dane.gov.pl/en" target="_blank">Open Government, Poland</a> | Poland Government Open Data | none | Yes | yes |
-| <a href="https://dados.gov.pt/en/docapi/" target="_blank">Open Government, Portugal</a> | Portugal Government Open Data | none | Yes | yes |
+| <a href="https://dados.gov.pt/pt/recursos/desenvolvimento/referencia-api" target="_blank">Open Government, Portugal</a> | Portugal Government Open Data | none | Yes | yes |
 | <a href="https://www.data.qld.gov.au/" target="_blank">Open Government, Queensland Government</a> | Queensland Government Open Data | none | Yes | unknown |
 | <a href="http://data.gov.ro/" target="_blank">Open Government, Romania</a> | Romania Government Open Data | none | No | unknown |
 | <a href="https://data.gov.sa" target="_blank">Open Government, Saudi Arabia</a> | Saudi Arabia Government Open Data | none | Yes | unknown |
-| <a href="https://data.gov.sg/developer" target="_blank">Open Government, Singapore</a> | Singapore Government Open Data | none | Yes | unknown |
+| <a href="https://data.gov.sg/" target="_blank">Open Government, Singapore</a> | Singapore Government Open Data | none | Yes | unknown |
 | <a href="https://data.gov.sk/en/" target="_blank">Open Government, Slovakia</a> | Slovakia Government Open Data | none | Yes | unknown |
 | <a href="https://podatki.gov.si/" target="_blank">Open Government, Slovenia</a> | Slovenia Government Open Data | none | Yes | no |
 | <a href="https://data.sa.gov.au/" target="_blank">Open Government, South Australian Government</a> | South Australian Government Open Data | none | Yes | unknown |
@@ -825,7 +815,6 @@ APIs for government related services
 | <a href="https://represent.opennorth.ca/" target="_blank">Represent by Open North</a> | Find Canadian Government Representatives | none | Yes | unknown |
 | <a href="https://developer.company-information.service.gov.uk/" target="_blank">UK Companies House</a> | UK Companies House Data from the UK government | `OAuth` | Yes | unknown |
 | <a href="https://uselection.togatech.org/api/" target="_blank">US Presidential Election Data by TogaTech</a> | Basic candidate data and live electoral vote counts for top two parties in US presidential election | none | Yes | no |
-| <a href="https://www.usa.gov/developer" target="_blank">USA.gov</a> | Authoritative information on U.S. programs, events, services and more | `apiKey` | Yes | unknown |
 | <a href="https://api.usaspending.gov/" target="_blank">USAspending.gov</a> | US federal spending data | none | Yes | unknown |
 
 
@@ -870,7 +859,7 @@ APIs for health related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="jobs"></a>
-### 💼 Jobs ![17 APIs](https://img.shields.io/badge/17-APIs-brightgreen)
+### 💼 Jobs ![16 APIs](https://img.shields.io/badge/16-APIs-brightgreen)
 APIs for jobs related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -881,7 +870,6 @@ APIs for jobs related services
 | <a href="https://www.careerjet.com/partners/api/" target="_blank">Careerjet</a> | Job search engine | `apiKey` | No | unknown |
 | <a href="https://devitjobs.uk/job_feed.xml" target="_blank">DevITjobs UK</a> | Jobs with GraphQL | none | Yes | yes |
 | <a href="https://findwork.dev/developers/" target="_blank">Findwork</a> | Job board | `apiKey` | Yes | unknown |
-| <a href="http://api.jobs2careers.com/api/spec.pdf" target="_blank">Jobs2Careers</a> | Job aggregator | `apiKey` | Yes | unknown |
 | <a href="https://jooble.org/api/about" target="_blank">Jooble</a> | Job search engine | `apiKey` | Yes | unknown |
 | <a href="http://www.juju.com/publisher/spec/" target="_blank">Juju</a> | Job search engine | `apiKey` | No | unknown |
 | <a href="https://github.com/workforce-data-initiative/skills-api/wiki/API-Overview" target="_blank">Open Skills</a> | Job titles, skills and related jobs data | none | No | unknown |
@@ -897,7 +885,7 @@ APIs for jobs related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="machine-learning"></a>
-### 🤖 Machine Learning ![40 APIs](https://img.shields.io/badge/40-APIs-brightgreen)
+### 🤖 Machine Learning ![39 APIs](https://img.shields.io/badge/39-APIs-brightgreen)
 APIs for machine learning related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -914,7 +902,7 @@ APIs for machine learning related services
 | <a href="https://docs.watchdata.io" target="_blank">Watchdata</a> | Provide simple and reliable API access to Ethereum blockchain | `apiKey` | Yes | unknown |
 | <a href="https://api.chucknorris.io" target="_blank">chucknorris.io</a> | JSON API for hand curated Chuck Norris jokes | none | Yes | unknown |
 | <a href="https://github.com/sameerkumar18/corporate-bs-generator-api" target="_blank">Corporate Buzz Words</a> | REST API for Corporate Buzz Words | none | Yes | yes |
-| <a href="https://excuser.herokuapp.com/" target="_blank">Excuser</a> | Get random excuses for various situations | none | Yes | unknown |
+| <a href="https://excuser-three.vercel.app/" target="_blank">Excuser</a> | Get random excuses for various situations | none | Yes | unknown |
 | <a href="https://api.aakhilv.me" target="_blank">Fun Fact</a> | A simple HTTPS api that can randomly select and return a fact from the FFA database | none | Yes | yes |
 | <a href="https://imgflip.com/api" target="_blank">Imgflip</a> | Gets an array of popular memes | none | Yes | unknown |
 | <a href="https://mememaker.github.io/API/" target="_blank">Meme Maker</a> | REST API for create your own meme | none | Yes | unknown |
@@ -926,13 +914,12 @@ APIs for machine learning related services
 | <a href="https://www.cloudmersive.com/image-recognition-and-processing-api" target="_blank">Cloudmersive</a> | Image captioning, face recognition, NSFW classification | `apiKey` | Yes | yes |
 | <a href="https://www.deepcode.ai" target="_blank">Deepcode</a> | AI for code review | none | Yes | unknown |
 | <a href="https://cloud.google.com/dialogflow/docs/" target="_blank">Dialogflow</a> | Natural Language Processing | `apiKey` | Yes | unknown |
-| <a href="http://uttesh.com/exude-api/" target="_blank">EXUDE-API</a> | Used for the primary ways for filtering the stopping, stemming words from the text data | none | Yes | yes |
 | <a href="https://faceapi.hirak.site/" target="_blank">Hirak FaceAPI</a> | Face detection, face recognition with age estimation/gender estimation, accurate, no quota limits | `apiKey` | Yes | unknown |
 | <a href="https://imagga.com/" target="_blank">Imagga</a> | Image Recognition Solutions like Tagging, Visual Search, NSFW moderation | `apiKey` | Yes | unknown |
 | <a href="https://rapidapi.com/user/inferdo" target="_blank">Inferdo</a> | Computer Vision services like Facial detection, Image labeling, NSFW classification | `apiKey` | Yes | unknown |
-| <a href="https://irisnet.de/api/" target="_blank">Irisnet</a> | Realtime content moderation API that blocks or blurs unwanted images in real-time | `apiKey` | Yes | yes |
+| <a href="https://api.irisnet.de/webjars/swagger-ui/index.html" target="_blank">Irisnet</a> | Realtime content moderation API that blocks or blurs unwanted images in real-time | `apiKey` | Yes | yes |
 | <a href="https://keen.io/" target="_blank">Keen IO</a> | Data Analytics | `apiKey` | Yes | unknown |
-| <a href="https://www.machinetutors.com/portfolio/MT_api.html" target="_blank">Machinetutors</a> | AI Solutions: Video/Image Classification & Tagging, NSFW, Icon/Image/Audio Search, NLP | `apiKey` | Yes | yes |
+| <a href="https://machinetutors.com/api/" target="_blank">Machinetutors</a> | AI Solutions: Video/Image Classification & Tagging, NSFW, Icon/Image/Audio Search, NLP | `apiKey` | Yes | yes |
 | <a href="https://messengerx.rtfd.io" target="_blank">MessengerX.io</a> | A FREE API for developers to build and monetize personalized ML based chat apps | `apiKey` | Yes | yes |
 | <a href="https://nlpcloud.io" target="_blank">NLP Cloud</a> | NLP API using spaCy and transformers for NER, sentiments, classification, summarization, and more | `apiKey` | Yes | unknown |
 | <a href="https://openvisionapi.com" target="_blank">OpenVisionAPI</a> | Open source computer vision API based on open source models | none | Yes | yes |
@@ -981,7 +968,7 @@ APIs for music related services
 | <a href="https://developers.soundcloud.com/docs/api/guide" target="_blank">SoundCloud</a> | With SoundCloud API you can build applications that will give more power to control your content | `OAuth` | Yes | unknown |
 | <a href="https://beta.developer.spotify.com/documentation/web-api/" target="_blank">Spotify</a> | View Spotify music catalog, manage users' libraries, get recommendations and more | `OAuth` | Yes | unknown |
 | <a href="https://tastedive.com/read/api" target="_blank">TasteDive</a> | Similar artist API (also works for movies and TV shows) | `apiKey` | Yes | unknown |
-| <a href="https://www.theaudiodb.com/api_guide.php" target="_blank">TheAudioDB</a> | Music | `apiKey` | Yes | unknown |
+| <a href="https://www.theaudiodb.com/free_music_api" target="_blank">TheAudioDB</a> | Music | `apiKey` | Yes | unknown |
 | <a href="https://api.vagalume.com.br/docs/" target="_blank">Vagalume</a> | Crowdsourced lyrics and music knowledge | `apiKey` | Yes | unknown |
 
 
@@ -1016,7 +1003,7 @@ APIs for news related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="open-data"></a>
-### 📓 Open Data ![35 APIs](https://img.shields.io/badge/35-APIs-brightgreen)
+### 📓 Open Data ![34 APIs](https://img.shields.io/badge/34-APIs-brightgreen)
 APIs for open data related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -1037,7 +1024,7 @@ APIs for open data related services
 | <a href="https://www.linkpreview.net" target="_blank">LinkPreview</a> | Get JSON formatted summary with title, description and preview image for any requested URL | `apiKey` | Yes | yes |
 | <a href="https://github.com/0x0is1/lowy-index-api-docs" target="_blank">Lowy Asia Power Index</a> | Get measure resources and influence to rank the relative power of states in Asia | none | Yes | unknown |
 | <a href="https://microlink.io" target="_blank">Microlink.io</a> | Extract structured data from any website | none | Yes | yes |
-| <a href="https://docs.data.nasdaq.com/" target="_blank">Nasdaq Data Link</a> | Stock market data | `apiKey` | Yes | unknown |
+| <a href="https://data.nasdaq.com/tools/api" target="_blank">Nasdaq Data Link</a> | Stock market data | `apiKey` | Yes | unknown |
 | <a href="https://www.nobelprize.org/about/developer-zone-2/" target="_blank">Nobel Prize</a> | Open data about nobel prizes and events | none | Yes | yes |
 | <a href="https://opendata.minneapolismn.gov/" target="_blank">Open Data Minneapolis</a> | Spatial (GIS) and non-spatial city data for Minneapolis | none | Yes | no |
 | <a href="https://africaopendata.org/" target="_blank">openAFRICA</a> | Large datasets repository of African open data | none | Yes | unknown |
@@ -1052,10 +1039,9 @@ APIs for open data related services
 | <a href="https://data.uio.no/" target="_blank">University of Oslo</a> | Courses, lecture videos, detailed information for courses etc. for the University of Oslo (Norway) | none | Yes | unknown |
 | <a href="https://upcdatabase.org/api" target="_blank">UPC database</a> | More than 1.5 million barcode numbers from all around the world | `apiKey` | Yes | unknown |
 | <a href="https://urbanobservatory.ac.uk" target="_blank">Urban Observatory</a> | The largest set of publicly available real time urban data in the UK | none | No | no |
-| <a href="https://warnely.com/developers" target="_blank">Warnely</a> | Composite travel-safety scores for 180 countries combining FCDO, US State, GPI, WGI, and live incidents (CC BY 4.0, OpenAPI 3.1) | none | Yes | yes |
 | <a href="https://www.wikidata.org/w/api.php?action=help" target="_blank">Wikidata</a> | Collaboratively edited knowledge base operated by the Wikimedia Foundation | `OAuth` | Yes | unknown |
 | <a href="https://www.mediawiki.org/wiki/API:Main_page" target="_blank">Wikipedia</a> | Mediawiki Encyclopedia | none | Yes | unknown |
-| <a href="https://www.yelp.com/developers/documentation/v3" target="_blank">Yelp</a> | Find Local Business | `OAuth` | Yes | unknown |
+| <a href="https://docs.developer.yelp.com/" target="_blank">Yelp</a> | Find Local Business | `OAuth` | Yes | unknown |
 
 
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
@@ -1066,7 +1052,7 @@ APIs for open source projects related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
 | :--- | :--- | :---: | :---: | :---: |
-| <a href="https://api.count.ly/reference" target="_blank">Countly</a> | Countly web analytics | none | No | unknown |
+| <a href="https://api.count.ly/api" target="_blank">Countly</a> | Countly web analytics | none | No | unknown |
 | <a href="https://api.creativecommons.engineering/" target="_blank">Creative Commons Catalog</a> | Search among openly licensed and public domain works | `OAuth` | Yes | yes |
 | <a href="https://www.datamuse.com/api/" target="_blank">Datamuse</a> | Word-finding query engine | none | Yes | unknown |
 | <a href="https://www.drupal.org/drupalorg/docs/api" target="_blank">Drupal.org</a> | Drupal.org | none | Yes | unknown |
@@ -1094,7 +1080,7 @@ APIs for patent related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="personality"></a>
-### 😎 Personality ![21 APIs](https://img.shields.io/badge/21-APIs-brightgreen)
+### 😎 Personality ![20 APIs](https://img.shields.io/badge/20-APIs-brightgreen)
 APIs for personality related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -1108,12 +1094,11 @@ APIs for personality related services
 | <a href="http://forismatic.com/en/api/" target="_blank">Forismatic</a> | Inspirational Quotes | none | No | unknown |
 | <a href="https://icanhazdadjoke.com/api" target="_blank">icanhazdadjoke</a> | The largest selection of dad jokes on the internet | none | Yes | unknown |
 | <a href="https://kanye.rest" target="_blank">kanye.rest</a> | REST API for random Kanye West quotes | none | Yes | yes |
-| <a href="https://kimiquotes.herokuapp.com/doc" target="_blank">kimiquotes</a> | Team radio and interview quotes by Finnish F1 legend Kimi Räikkönen | none | Yes | yes |
+| <a href="https://kimiquotes.pages.dev/" target="_blank">kimiquotes</a> | Team radio and interview quotes by Finnish F1 legend Kimi Räikkönen | none | Yes | yes |
 | <a href="https://github.com/Medium/medium-api-docs" target="_blank">Medium</a> | Community of readers and writers offering unique perspectives on ideas | `OAuth` | Yes | unknown |
 | <a href="https://github.com/skolakoda/programming-quotes-api" target="_blank">Programming Quotes</a> | Programming Quotes API for open source projects | none | Yes | unknown |
 | <a href="https://github.com/lukePeavey/quotable" target="_blank">Quotable Quotes</a> | Quotable is a free, open source quotations API | none | Yes | unknown |
 | <a href="https://pprathameshmore.github.io/QuoteGarden/" target="_blank">Quote Garden</a> | REST API for more than 5000 famous quotes | none | Yes | unknown |
-| <a href="https://quoteclear.web.app/" target="_blank">quoteclear</a> | Ever-growing list of James Clear quotes from the 3-2-1 Newsletter | none | Yes | yes |
 | <a href="https://quotesondesign.com/api/" target="_blank">Quotes on Design</a> | Inspirational Quotes | none | Yes | unknown |
 | <a href="https://github.com/tlcheah2/stoic-quote-lambda-public-api" target="_blank">Stoicism Quote</a> | Quotes about Stoicism | none | Yes | unknown |
 | <a href="https://theysaidso.com/api/" target="_blank">They Said So Quotes</a> | Quotes Trusted by many fortune brands around the world | none | Yes | unknown |
@@ -1140,7 +1125,7 @@ APIs for phone related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="photography"></a>
-### 📸 Photography ![26 APIs](https://img.shields.io/badge/26-APIs-brightgreen)
+### 📸 Photography ![25 APIs](https://img.shields.io/badge/25-APIs-brightgreen)
 APIs for photography related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -1148,7 +1133,7 @@ APIs for photography related services
 | <a href="https://screenshotlayer.com" target="_blank">apilayer screenshotlayer</a> | URL 2 Image | none | Yes | unknown |
 | <a href="https://apitemplate.io" target="_blank">APITemplate.io</a> | Dynamically generate images and PDFs from templates with a simple API | `apiKey` | Yes | yes |
 | <a href="https://cheetaho.com/docs/getting-started/" target="_blank">CheetahO</a> | Photo optimization and resize | `apiKey` | Yes | unknown |
-| <a href="https://duply.co/docs#getting-started-api" target="_blank">Duply</a> | Generate, Edit, Scale and Manage Images and Videos Smarter & Faster | `apiKey` | Yes | yes |
+| <a href="https://duply.co/image-api" target="_blank">Duply</a> | Generate, Edit, Scale and Manage Images and Videos Smarter & Faster | `apiKey` | Yes | yes |
 | <a href="https://dynapictures.com/docs/" target="_blank">DynaPictures</a> | Generate Hundreds of Personalized Images in Minutes | `apiKey` | Yes | yes |
 | <a href="https://www.flickr.com/services/api/" target="_blank">Flickr</a> | Flickr Services | `OAuth` | Yes | unknown |
 | <a href="http://developers.gettyimages.com/en/" target="_blank">Getty Images</a> | Build applications using the world's most powerful imagery | `OAuth` | Yes | unknown |
@@ -1156,7 +1141,6 @@ APIs for photography related services
 | <a href="https://developers.google.com/photos" target="_blank">Google Photos</a> | Integrate Google Photos with your apps or devices | `OAuth` | Yes | unknown |
 | <a href="https://apilayer.com/marketplace/image_upload-api" target="_blank">Image Upload</a> | Image Optimization | `apiKey` | Yes | unknown |
 | <a href="https://apidocs.imgur.com/" target="_blank">Imgur</a> | Images | `OAuth` | Yes | unknown |
-| <a href="https://imsea.herokuapp.com/" target="_blank">Imsea</a> | Free image search | none | Yes | unknown |
 | <a href="https://picsum.photos/" target="_blank">Lorem Picsum</a> | Images from Unsplash | none | Yes | unknown |
 | <a href="https://objectcut.com/" target="_blank">ObjectCut</a> | Image Background removal | `apiKey` | Yes | yes |
 | <a href="https://www.pexels.com/api/" target="_blank">Pexels</a> | Free Stock Photos and Videos | `apiKey` | Yes | yes |
@@ -1176,13 +1160,13 @@ APIs for photography related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="science--math"></a>
-### 🔬 Science & Math ![31 APIs](https://img.shields.io/badge/31-APIs-brightgreen)
+### 🔬 Science & Math ![29 APIs](https://img.shields.io/badge/29-APIs-brightgreen)
 APIs for science & math related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
 | :--- | :--- | :---: | :---: | :---: |
 | <a href="https://api.arcsecond.io/" target="_blank">arcsecond.io</a> | Multiple astronomy data sources | none | Yes | unknown |
-| <a href="https://arxiv.org/help/api/user-manual" target="_blank">arXiv</a> | Curated research-sharing platform: physics, mathematics, quantitative finance, and economics | none | Yes | unknown |
+| <a href="https://info.arxiv.org/help/api/user-manual.html" target="_blank">arXiv</a> | Curated research-sharing platform: physics, mathematics, quantitative finance, and economics | none | Yes | unknown |
 | <a href="https://bgpt.pro" target="_blank">BGPT</a> | Scientific paper search with structured full-text evidence (methods, limitations, COI, quality scores) | none | Yes | yes |
 | <a href="https://core.ac.uk/services#api" target="_blank">CORE</a> | Access the world's Open Access research papers | `apiKey` | Yes | unknown |
 | <a href="https://www.gbif.org/developer/summary" target="_blank">GBIF</a> | Global Biodiversity Information Facility | none | Yes | yes |
@@ -1198,7 +1182,6 @@ APIs for science & math related services
 | <a href="https://ui.adsabs.harvard.edu/help/api/api-docs.html" target="_blank">NASA ADS</a> | NASA Astrophysics Data System | `OAuth` | Yes | yes |
 | <a href="https://newton.vercel.app" target="_blank">Newton</a> | Symbolic and Arithmetic Math Calculator | none | Yes | no |
 | <a href="https://math.tools/api/numbers/" target="_blank">Numbers</a> | Number of the day, random number, number facts and anything else you want to do with numbers | `apiKey` | Yes | no |
-| <a href="https://oceanfacts.herokuapp.com/" target="_blank">Ocean Facts</a> | Facts pertaining to the physical science of Oceanography | none | Yes | unknown |
 | <a href="http://open-notify.org/Open-Notify-API/" target="_blank">Open Notify</a> | ISS astronauts, current location, etc | none | No | no |
 | <a href="https://developer.osf.io" target="_blank">Open Science Framework</a> | Repository and archive for study designs, research materials, data, manuscripts, etc | none | Yes | unknown |
 | <a href="https://www2.purpleair.com/" target="_blank">Purple Air</a> | Real Time Air Quality Monitoring | none | Yes | unknown |
@@ -1211,13 +1194,12 @@ APIs for science & math related services
 | <a href="https://earthquake.usgs.gov/fdsnws/event/1/" target="_blank">USGS Earthquake Hazards Program</a> | Earthquakes data real-time | none | Yes | no |
 | <a href="https://waterservices.usgs.gov/" target="_blank">USGS Water Services</a> | Water quality and level info for rivers and lakes | none | Yes | no |
 | <a href="https://datahelpdesk.worldbank.org/knowledgebase/topics/125589" target="_blank">World Bank</a> | World Data | none | Yes | no |
-| <a href="https://x-math.herokuapp.com/" target="_blank">xMath</a> | Random mathematical expressions | none | Yes | yes |
 
 
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="security"></a>
-### 🔒 Security ![37 APIs](https://img.shields.io/badge/37-APIs-brightgreen)
+### 🔒 Security ![34 APIs](https://img.shields.io/badge/34-APIs-brightgreen)
 APIs for security related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -1228,18 +1210,16 @@ APIs for security related services
 | <a href="https://github.com/fingerprintjs/botd" target="_blank">Botd</a> | Botd is a browser library for JavaScript bot detection | `apiKey` | Yes | yes |
 | <a href="https://docs.bugcrowd.com/api/getting-started/" target="_blank">Bugcrowd</a> | Bugcrowd API for interacting and tracking the reported issues programmatically | `apiKey` | Yes | unknown |
 | <a href="https://search.censys.io/api" target="_blank">Censys</a> | Search engine for Internet connected host and devices | `apiKey` | Yes | no |
-| <a href="https://classify-web.herokuapp.com/#/api" target="_blank">Classify</a> | Encrypting & decrypting text messages | none | Yes | yes |
 | <a href="https://completecriminalchecks.com/Developers" target="_blank">Complete Criminal Checks</a> | Provides data of offenders from all U.S. States and Pureto Rico | `apiKey` | Yes | yes |
 | <a href="https://crxcavator.io/apidocs" target="_blank">CRXcavator</a> | Chrome extension risk scoring | `apiKey` | Yes | unknown |
-| <a href="https://github.com/Dehash-lt/api" target="_blank">Dehash.lt</a> | Hash decryption MD5, SHA1, SHA3, SHA256, SHA384, SHA512 | none | Yes | unknown |
 | <a href="https://docs.emailrep.io/" target="_blank">EmailRep</a> | Email address threat and risk prediction | none | Yes | unknown |
 | <a href="https://github.com/polarspetroll/EscapeAPI" target="_blank">Escape</a> | An API for escaping different kind of queries | none | Yes | no |
 | <a href="https://filterlists.com" target="_blank">FilterLists</a> | Lists of filters for adblockers and firewalls | none | Yes | unknown |
 | <a href="https://dev.fingerprintjs.com/docs" target="_blank">FingerprintJS Pro</a> | Fraud detection API offering highly accurate browser fingerprinting | `apiKey` | Yes | yes |
 | <a href="https://www.fraudlabspro.com/developer/api/screen-order" target="_blank">FraudLabs Pro</a> | Screen order information using AI to detect frauds | `apiKey` | Yes | unknown |
 | <a href="https://api-docs.fullhunt.io/#introduction" target="_blank">FullHunt</a> | Searchable attack surface database of the entire internet | `apiKey` | Yes | unknown |
-| <a href="https://api.gitguardian.com/doc" target="_blank">GitGuardian</a> | Scan files for secrets (API Keys, database credentials) | `apiKey` | Yes | no |
-| <a href="https://docs.greynoise.io/reference/get_v3-community-ip" target="_blank">GreyNoise</a> | Query IPs in the GreyNoise dataset and retrieve a subset of the full IP context data | `apiKey` | Yes | unknown |
+| <a href="https://api.gitguardian.com/docs" target="_blank">GitGuardian</a> | Scan files for secrets (API Keys, database credentials) | `apiKey` | Yes | no |
+| <a href="https://docs.greynoise.io/reference" target="_blank">GreyNoise</a> | Query IPs in the GreyNoise dataset and retrieve a subset of the full IP context data | `apiKey` | Yes | unknown |
 | <a href="https://api.hackerone.com/" target="_blank">HackerOne</a> | The industry’s first hacker API that helps increase productivity towards creative bug bounty hunting | `apiKey` | Yes | unknown |
 | <a href="https://hashable.space/pages/api/" target="_blank">Hashable</a> | A REST API to access high level cryptographic functions and methods | none | Yes | yes |
 | <a href="https://haveibeenpwned.com/API/v3" target="_blank">HaveIBeenPwned</a> | Passwords which have previously been exposed in data breaches | `apiKey` | Yes | unknown |
@@ -1256,7 +1236,6 @@ APIs for security related services
 | <a href="https://securitytrails.com/corp/apidocs" target="_blank">SecurityTrails</a> | Domain and IP related information such as current and historical WHOIS and DNS records | `apiKey` | Yes | unknown |
 | <a href="https://developer.shodan.io/" target="_blank">Shodan</a> | Search engine for Internet connected devices | `apiKey` | Yes | unknown |
 | <a href="https://spyse-dev.readme.io/reference/quick-start" target="_blank">Spyse</a> | Access data on all Internet assets and build powerful attack surface management applications | `apiKey` | Yes | unknown |
-| <a href="https://threatjammer.com/docs/index" target="_blank">Threat Jammer</a> | Risk scoring service from curated threat intelligence data | `apiKey` | Yes | unknown |
 | <a href="https://data.police.uk/docs/" target="_blank">UK Police</a> | UK Police data | none | Yes | unknown |
 | <a href="https://vuldb.com/?doc.api" target="_blank">VulDB</a> | VulDB API allows to initiate queries for one or more items along with transactional bots | `apiKey` | Yes | unknown |
 
@@ -1264,14 +1243,13 @@ APIs for security related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="shopping"></a>
-### 🛍️ Shopping ![14 APIs](https://img.shields.io/badge/14-APIs-brightgreen)
+### 🛍️ Shopping ![13 APIs](https://img.shields.io/badge/13-APIs-brightgreen)
 APIs for shopping related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
 | :--- | :--- | :---: | :---: | :---: |
 | <a href="https://bestbuyapis.github.io/api-documentation/#overview" target="_blank">Best Buy</a> | Products, Buying Options, Categories, Recommendations, Stores and Commerce | `apiKey` | Yes | unknown |
 | <a href="https://www.digikey.com/en/resources/api-solutions" target="_blank">Digi-Key</a> | Retrieve price and inventory of electronic components as well as place orders | `OAuth` | Yes | unknown |
-| <a href="https://dummyproducts-api.herokuapp.com/" target="_blank">Dummy Products</a> | An api to fetch dummy e-commerce products JSON data with placeholder images | `apiKey` | Yes | yes |
 | <a href="https://developer.ebay.com/" target="_blank">eBay</a> | Sell and Buy on eBay | `OAuth` | Yes | unknown |
 | <a href="https://www.etsy.com/developers/documentation/getting_started/api_basics" target="_blank">Etsy</a> | Manage shop and interact with listings | `OAuth` | Yes | unknown |
 | <a href="https://seller.flipkart.com/api-docs/FMSAPI.html" target="_blank">Flipkart Marketplace</a> | Product listing management, Order Fulfilment in the Flipkart Marketplace | `OAuth` | Yes | yes |
@@ -1288,14 +1266,13 @@ APIs for shopping related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="social"></a>
-### 👥 Social ![37 APIs](https://img.shields.io/badge/37-APIs-brightgreen)
+### 👥 Social ![36 APIs](https://img.shields.io/badge/36-APIs-brightgreen)
 APIs for social related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
 | :--- | :--- | :---: | :---: | :---: |
 | <a href="https://github.com/4chan/4chan-API" target="_blank">4chan</a> | Simple image-based bulletin board dedicated to a variety of topics | none | Yes | yes |
 | <a href="https://www.ayrshare.com" target="_blank">Ayrshare</a> | Social media APIs to post, get analytics, and manage multiple users social media accounts | `apiKey` | Yes | yes |
-| <a href="https://aztro.sameerkumar.website/" target="_blank">aztro</a> | Daily horoscope info for yesterday, today, and tomorrow | none | Yes | unknown |
 | <a href="https://developers.google.com/blogger/" target="_blank">Blogger</a> | The Blogger APIs allows client applications to view and update Blogger content | `OAuth` | Yes | unknown |
 | <a href="https://developer.ciscospark.com" target="_blank">Cisco Spark</a> | Team Collaboration Software | `OAuth` | Yes | unknown |
 | <a href="https://discord.com/developers/docs/intro" target="_blank">Discord</a> | Make bots for Discord, integrate Discord onto an external platform | `OAuth` | Yes | unknown |
@@ -1318,7 +1295,7 @@ APIs for social related services
 | <a href="https://developers.pinterest.com/" target="_blank">Pinterest</a> | The world's catalog of ideas | `OAuth` | Yes | unknown |
 | <a href="https://api.producthunt.com/v2/docs" target="_blank">Product Hunt</a> | The best new products in tech | `OAuth` | Yes | unknown |
 | <a href="https://www.reddit.com/dev/api" target="_blank">Reddit</a> | Homepage of the internet | `OAuth` | Yes | unknown |
-| <a href="https://developers.revolt.chat/api/" target="_blank">Revolt</a> | Revolt open source Discord alternative | `apiKey` | Yes | unknown |
+| <a href="https://developers.stoat.chat/" target="_blank">Stoat (formerly Revolt)</a> | Revolt open source Discord alternative | `apiKey` | Yes | unknown |
 | <a href="https://api.slack.com/" target="_blank">Slack</a> | Team Instant Messaging | `OAuth` | Yes | unknown |
 | <a href="https://dev.tamtam.chat/" target="_blank">TamTam</a> | Bot API to interact with TamTam | `apiKey` | Yes | unknown |
 | <a href="https://core.telegram.org/bots/api" target="_blank">Telegram Bot</a> | Simplified HTTP version of the MTProto API for bots | `apiKey` | Yes | unknown |
@@ -1335,7 +1312,7 @@ APIs for social related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="sports--fitness"></a>
-### ⚽ Sports & Fitness ![97 APIs](https://img.shields.io/badge/97-APIs-brightgreen)
+### ⚽ Sports & Fitness ![95 APIs](https://img.shields.io/badge/95-APIs-brightgreen)
 APIs for sports & fitness related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -1362,7 +1339,6 @@ APIs for sports & fitness related services
 | <a href="https://data.oddsmagnet.com" target="_blank">Oddsmagnet</a> | Odds history from multiple UK bookmakers | none | Yes | yes |
 | <a href="https://www.openligadb.de" target="_blank">OpenLigaDB</a> | Crowd sourced sports league results | none | Yes | yes |
 | <a href="https://rapidapi.com/heisenbug/api/premier-league-live-scores/" target="_blank">Premier League Standings</a> | All Current Premier League Standings and Statistics | `apiKey` | Yes | unknown |
-| <a href="https://sportdataapi.com" target="_blank">Sport Data</a> | Get sports data from all over the world | `apiKey` | Yes | unknown |
 | <a href="https://docs.sportmonks.com/cricket/" target="_blank">Sportmonks Cricket</a> | Live cricket score, player statistics and fantasy API | `apiKey` | Yes | unknown |
 | <a href="https://docs.sportmonks.com/football/" target="_blank">Sportmonks Football</a> | Football score/schedule, news api, tv channels, stats, history, display standing e.g. epl, la liga | `apiKey` | Yes | unknown |
 | <a href="https://api.squiggle.com.au" target="_blank">Squiggle</a> | Fixtures, results and predictions for Australian Football League matches | none | Yes | yes |
@@ -1380,7 +1356,6 @@ APIs for sports & fitness related services
 | <a href="http://api.bart.gov" target="_blank">Bay Area Rapid Transit</a> | Stations and predicted arrivals for BART | `apiKey` | No | unknown |
 | <a href="https://www.bcferriesapi.ca" target="_blank">BC Ferries</a> | Sailing times and capacities for BC Ferries | none | Yes | yes |
 | <a href="https://docs.bic-boxtech.org/" target="_blank">BIC-Boxtech</a> | Container technical detail for the global container fleet | `OAuth` | Yes | unknown |
-| <a href="https://dev.blablacar.com" target="_blank">BlaBlaCar</a> | Search car sharing trips | `apiKey` | Yes | unknown |
 | <a href="https://www.mbta.com/developers/v3-api" target="_blank">Boston MBTA Transit</a> | Stations and predicted arrivals for MBTA | `apiKey` | Yes | unknown |
 | <a href="https://github.com/transitland/transitland-datastore/blob/master/README.md#api-endpoints" target="_blank">Community Transit</a> | Transitland API | none | Yes | unknown |
 | <a href="https://rapidapi.com/obryan-software-obryan-software-default/api/compare-flight-prices/" target="_blank">Compare Flight Prices</a> | API for comparing flight prices across platforms | `apiKey` | Yes | unknown |
@@ -1394,10 +1369,10 @@ APIs for sports & fitness related services
 | <a href="http://app.metrolisboa.pt/status/getLinhas.php" target="_blank">Metro Lisboa</a> | Delays in subway lines | none | No | no |
 | <a href="https://doc.navitia.io/" target="_blank">Navitia</a> | The open API for building cool stuff with transport data | `apiKey` | Yes | unknown |
 | <a href="https://openchargemap.org/site/develop/api" target="_blank">Open Charge Map</a> | Global public registry of electric vehicle charging locations | `apiKey` | Yes | yes |
-| <a href="https://opensky-network.org/apidoc/index.html" target="_blank">OpenSky Network</a> | Free real-time ADS-B aviation data | none | Yes | unknown |
+| <a href="https://opensky-network.org/data/api" target="_blank">OpenSky Network</a> | Free real-time ADS-B aviation data | none | Yes | unknown |
 | <a href="https://www.digital.sncf.com/startup/api" target="_blank">Railway Transport for France</a> | SNCF public API | `apiKey` | Yes | unknown |
 | <a href="https://www.refugerestrooms.org/api/docs/#!/restrooms" target="_blank">REFUGE Restrooms</a> | Provides safe restroom access for transgender, intersex and gender nonconforming individuals | none | Yes | unknown |
-| <a href="https://developer.sabre.com/guides/travel-agency/quickstart/getting-started-in-travel" target="_blank">Sabre for Developers</a> | Travel Search - Limited usage | `apiKey` | Yes | unknown |
+| <a href="https://developer.sabre.com/" target="_blank">Sabre for Developers</a> | Travel Search - Limited usage | `apiKey` | Yes | unknown |
 | <a href="https://developer.schiphol.nl/" target="_blank">Schiphol Airport</a> | Schiphol | `apiKey` | Yes | unknown |
 | <a href="https://creativecommons.tankerkoenig.de/swagger/" target="_blank">Tankerkoenig</a> | German realtime gas/diesel prices | `apiKey` | Yes | yes |
 | <a href="https://www.transit.land/documentation/datastore/api-endpoints.html" target="_blank">TransitLand</a> | Transit Aggregation | none | Yes | unknown |
@@ -1409,9 +1384,9 @@ APIs for sports & fitness related services
 | <a href="https://bkkfutar.docs.apiary.io" target="_blank">Transport for Budapest, Hungary</a> | Budapest public transport API | none | Yes | unknown |
 | <a href="http://www.transitchicago.com/developers/" target="_blank">Transport for Chicago, US</a> | Chicago Transit Authority (CTA) | `apiKey` | No | unknown |
 | <a href="https://www.chaps.cz/eng/products/idos-internet" target="_blank">Transport for Czech Republic</a> | Czech transport API | none | Yes | unknown |
-| <a href="http://www.rtd-denver.com/gtfs-developer-guide.shtml" target="_blank">Transport for Denver, US</a> | RTD | none | No | unknown |
+| <a href="https://www.rtd-denver.com/open-records/open-spatial-information/gtfs" target="_blank">Transport for Denver, US</a> | RTD | none | No | unknown |
 | <a href="https://digitransit.fi/en/developers/" target="_blank">Transport for Finland</a> | Finnish transport API | none | Yes | unknown |
-| <a href="http://data.deutschebahn.com/dataset/api-fahrplan" target="_blank">Transport for Germany</a> | Deutsche Bahn (DB) API | `apiKey` | No | unknown |
+| <a href="https://data.deutschebahn.com/opendata" target="_blank">Transport for Germany</a> | Deutsche Bahn (DB) API | `apiKey` | No | unknown |
 | <a href="https://www.mobilites-m.fr/pages/opendata/OpenDataApi.html" target="_blank">Transport for Grenoble, France</a> | Grenoble public transport | none | No | no |
 | <a href="https://opendata.rmv.de/site/start.html" target="_blank">Transport for Hessen, Germany</a> | RMV API (Public Transport in Hessen) | none | Yes | unknown |
 | <a href="http://hea.thebus.org/api_info.asp" target="_blank">Transport for Honolulu, US</a> | Honolulu Transportation Information | `apiKey` | No | unknown |
@@ -1442,7 +1417,7 @@ APIs for sports & fitness related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="test-data"></a>
-### 📋 Test Data ![21 APIs](https://img.shields.io/badge/21-APIs-brightgreen)
+### 📋 Test Data ![19 APIs](https://img.shields.io/badge/19-APIs-brightgreen)
 APIs for test data related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -1462,8 +1437,6 @@ APIs for test data related services
 | <a href="https://randommer.io/randommer-api" target="_blank">Randommer</a> | Random data generator | `apiKey` | Yes | yes |
 | <a href="https://randomuser.me" target="_blank">RandomUser</a> | Generates and list user data | none | Yes | unknown |
 | <a href="https://robohash.org/" target="_blank">RoboHash</a> | Generate random robot/alien avatars | none | Yes | unknown |
-| <a href="https://random-names-api.herokuapp.com/public" target="_blank">Spanish random names</a> | Generate spanish names (with gender) randomly | none | Yes | unknown |
-| <a href="https://palabras-aleatorias-public-api.herokuapp.com" target="_blank">Spanish random words</a> | Generate spanish words randomly | none | Yes | unknown |
 | <a href="https://thispersondoesnotexist.com" target="_blank">This Person Does not Exist</a> | Generates real-life faces of people who do not exist | none | Yes | unknown |
 | <a href="https://www.uuidtools.com/docs" target="_blank">UUID Generator</a> | Generate UUIDs | none | Yes | no |
 | <a href="http://whatthecommit.com/index.txt" target="_blank">What The Commit</a> | Random commit message generator | none | No | yes |
@@ -1515,7 +1488,7 @@ APIs for tracking related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="url-shorteners"></a>
-### 🖇️ URL Shorteners ![18 APIs](https://img.shields.io/badge/18-APIs-brightgreen)
+### 🖇️ URL Shorteners ![16 APIs](https://img.shields.io/badge/16-APIs-brightgreen)
 APIs for url shorteners related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -1531,11 +1504,9 @@ APIs for url shorteners related services
 | <a href="https://github.blog/2011-11-10-git-io-github-url-shortener/" target="_blank">Git.io</a> | Git.io URL shortener | none | Yes | unknown |
 | <a href="https://github.com/robvanbakel/gotiny-api" target="_blank">GoTiny</a> | A lightweight URL shortener, focused on ease-of-use for the developer and end-user | none | Yes | yes |
 | <a href="http://mgnet.me/api.html" target="_blank">Mgnet.me</a> | Torrent URL shorten API | none | Yes | no |
-| <a href="https://owo.vc/api" target="_blank">owo</a> | A simple link obfuscator/shortener | none | Yes | unknown |
+| <a href="https://owo.vc/api.html" target="_blank">owo</a> | A simple link obfuscator/shortener | none | Yes | unknown |
 | <a href="https://developers.rebrandly.com/v1/docs" target="_blank">Rebrandly</a> | Custom URL shortener for sharing branded links | `apiKey` | Yes | unknown |
-| <a href="https://github.com/FayasNoushad/Short-Link-API" target="_blank">Short Link</a> | Short URLs support so many domains | none | Yes | unknown |
 | <a href="https://shrtco.de/docs" target="_blank">Shrtcode</a> | URl Shortener with multiple Domains | none | Yes | yes |
-| <a href="https://shrtlnk.dev/developer" target="_blank">Shrtlnk</a> | Simple and efficient short link creation | `apiKey` | Yes | yes |
 | <a href="https://tinyurl.com/app/dev" target="_blank">TinyURL</a> | Shorten long URLs | `apiKey` | Yes | no |
 | <a href="https://urlbae.com/developers" target="_blank">UrlBae</a> | Simple and efficient short link creation | `apiKey` | Yes | yes |
 
@@ -1543,7 +1514,7 @@ APIs for url shorteners related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="video"></a>
-### 🎥 Video ![39 APIs](https://img.shields.io/badge/39-APIs-brightgreen)
+### 🎥 Video ![36 APIs](https://img.shields.io/badge/36-APIs-brightgreen)
 APIs for video related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -1551,21 +1522,19 @@ APIs for video related services
 | <a href="https://anapioficeandfire.com/" target="_blank">An API of Ice And Fire</a> | Game Of Thrones API | none | Yes | unknown |
 | <a href="https://bobs-burgers-api-ui.herokuapp.com" target="_blank">Bob's Burgers</a> | Bob's Burgers API | none | Yes | yes |
 | <a href="https://github.com/shevabam/breaking-bad-quotes" target="_blank">Breaking Bad Quotes</a> | Some Breaking Bad quotes | none | Yes | unknown |
-| <a href="https://catchtheshow.herokuapp.com/api/documentation" target="_blank">Catch The Show</a> | REST API for next-episode.net | none | Yes | unknown |
 | <a href="http://www.ceskatelevize.cz/xml/tv-program/" target="_blank">Czech Television</a> | TV programme of Czech TV | none | No | unknown |
 | <a href="https://developer.dailymotion.com/" target="_blank">Dailymotion</a> | Dailymotion Developer API | `OAuth` | Yes | unknown |
 | <a href="https://github.com/ywalia01/dune-api" target="_blank">Dune</a> | A simple API which provides you with book, character, movie and quotes JSON data | none | Yes | yes |
 | <a href="https://finalspaceapi.com/docs/" target="_blank">Final Space</a> | Final Space API | none | Yes | yes |
 | <a href="https://gameofthronesquotes.xyz/" target="_blank">Game of Thrones Quotes</a> | Some Game of Thrones quotes | none | Yes | unknown |
-| <a href="https://hp-api.herokuapp.com/" target="_blank">Harry Potter Charactes</a> | Harry Potter Characters Data with with imagery | none | Yes | unknown |
+| <a href="https://hp-api.onrender.com/" target="_blank">Harry Potter Charactes</a> | Harry Potter Characters Data with with imagery | none | Yes | unknown |
 | <a href="https://github.com/SpEcHiDe/IMDbOT" target="_blank">IMDbOT</a> | Unofficial IMDb Movie / Series Information | none | Yes | yes |
 | <a href="https://json2video.com" target="_blank">JSON2Video</a> | Create and edit videos programmatically: watermarks,resizing,slideshows,voice-over,text animations | `apiKey` | Yes | no |
 | <a href="https://github.com/shadowoff09/lucifer-quotes" target="_blank">Lucifer Quotes</a> | Returns Lucifer quotes | none | Yes | unknown |
 | <a href="https://github.com/DiljotSG/MCU-Countdown" target="_blank">MCU Countdown</a> | A Countdown to the next MCU Film | none | Yes | yes |
-| <a href="https://nodejs-quoteapp.herokuapp.com/" target="_blank">Motivational Quotes</a> | Random Motivational Quotes | none | Yes | unknown |
 | <a href="https://github.com/F4R4N/movie-quote/" target="_blank">Movie Quote</a> | Random Movie and Series Quotes | none | Yes | yes |
 | <a href="http://www.omdbapi.com/" target="_blank">Open Movie Database</a> | Movie information | `apiKey` | Yes | unknown |
-| <a href="https://owen-wilson-wow-api.herokuapp.com" target="_blank">Owen Wilson Wow</a> | API for actor Owen Wilson's "wow" exclamations in movies | none | Yes | yes |
+| <a href="https://owen-wilson-wow-api.onrender.com/" target="_blank">Owen Wilson Wow</a> | API for actor Owen Wilson's "wow" exclamations in movies | none | Yes | yes |
 | <a href="https://github.com/jamesseanwright/ron-swanson-quotes#ron-swanson-quotes-api" target="_blank">Ron Swanson Quotes</a> | Television | none | Yes | unknown |
 | <a href="https://simkl.docs.apiary.io" target="_blank">Simkl</a> | Movie, TV and Anime data | `apiKey` | Yes | unknown |
 | <a href="http://stapi.co" target="_blank">STAPI</a> | Information on all things Star Trek | none | No | no |
@@ -1578,7 +1547,6 @@ APIs for video related services
 | <a href="https://vampire-diaries-api.netlify.app/" target="_blank">The Vampire Diaries</a> | TV Show Data | `apiKey` | Yes | yes |
 | <a href="https://thronesapi.com/" target="_blank">ThronesApi</a> | Game Of Thrones Characters Data with imagery | none | Yes | unknown |
 | <a href="https://www.themoviedb.org/documentation/api" target="_blank">TMDb</a> | Community-based movie data | `apiKey` | Yes | unknown |
-| <a href="https://www.traileraddict.com/trailerapi" target="_blank">TrailerAddict</a> | Easily embed trailers from TrailerAddict | `apiKey` | No | unknown |
 | <a href="https://trakt.docs.apiary.io/" target="_blank">Trakt</a> | Movie and TV Data | `apiKey` | Yes | yes |
 | <a href="https://thetvdb.com/api-information" target="_blank">TVDB</a> | Television data | `apiKey` | Yes | unknown |
 | <a href="http://www.tvmaze.com/api" target="_blank">TVMaze</a> | TV Show Data | none | No | unknown |
@@ -1592,7 +1560,7 @@ APIs for video related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="weather"></a>
-### ⛅ Weather ![31 APIs](https://img.shields.io/badge/31-APIs-brightgreen)
+### ⛅ Weather ![30 APIs](https://img.shields.io/badge/30-APIs-brightgreen)
 APIs for weather related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -1611,7 +1579,6 @@ APIs for weather related services
 | <a href="https://www.hko.gov.hk/en/abouthko/opendata_intro.htm" target="_blank">Hong Kong Obervatory</a> | Provide weather information, earthquake information, and climate data | none | Yes | unknown |
 | <a href="https://www.metaweather.com/api/" target="_blank">MetaWeather</a> | Weather | none | Yes | no |
 | <a href="https://api.met.no/weatherapi/documentation" target="_blank">Meteorologisk Institutt</a> | Weather and climate data | `User-Agent` | Yes | unknown |
-| <a href="https://m3o.com/weather/api" target="_blank">Micro Weather</a> | Real time weather forecasts and historic data | `apiKey` | Yes | unknown |
 | <a href="http://api.oceandrivers.com/static/docs.html" target="_blank">ODWeather</a> | Weather and weather webcams | none | No | unknown |
 | <a href="https://docs.oikolab.com" target="_blank">Oikolab</a> | 70+ years of global, hourly historical and forecast weather data from NOAA and ECMWF | `apiKey` | Yes | yes |
 | <a href="https://open-meteo.com/" target="_blank">Open-Meteo</a> | Global weather forecast API for non-commercial use | none | Yes | yes |

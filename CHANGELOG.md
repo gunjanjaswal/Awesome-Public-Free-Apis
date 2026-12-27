@@ -7,6 +7,11 @@ Automated data refreshes (popularity, status, dates) are not listed.
 
 ### Removed
 - 62 APIs whose domains no longer resolve in DNS (checked twice, including the www and bare variants). Category counts in the README are updated to match.
+- 41 more APIs whose docs return 404 and have no live replacement: mostly apps that lived on Heroku's retired free tier, shut-down services (Bittrex, LocalBitcoins, Code.gov, BlaBlaCar's developer portal), and M3O's endpoints, which are now paid per call.
+
+### Changed
+- Fixed 40 links whose docs moved, including Studio Ghibli, Harry Potter and Owen Wilson Wow (now on Vercel and Render), arXiv, VirusTotal, Alpaca, Bybit and Nasdaq Data Link.
+- Sendinblue is listed as Brevo, and Revolt as Stoat, to match their new names.
 
 ## 2026-06-26
 
