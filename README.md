@@ -535,7 +535,7 @@ APIs for food & drink related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="games--comics"></a>
-### 🎮 Games & Comics ![90 APIs](https://img.shields.io/badge/90-APIs-brightgreen)
+### 🎮 Games & Comics ![91 APIs](https://img.shields.io/badge/91-APIs-brightgreen)
 APIs for games & comics related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -570,6 +570,7 @@ APIs for games & comics related services
 | <a href="https://fortnitetracker.com/site-api" target="_blank">Fortnite</a> | Fortnite Stats | `apiKey` | Yes | unknown |
 | <a href="https://www.freetogame.com/api-doc" target="_blank">FreeToGame</a> | Free-To-Play Games Database | none | Yes | yes |
 | <a href="https://api.funtranslations.com/" target="_blank">FunTranslations</a> | Translate Text into funny languages | none | Yes | yes |
+| <a href="https://gameprijs.nl/developers" target="_blank">Gameprijs</a> | Dutch prices of games, consoles and prepaid cards in EUR, with checkout fees included | none | Yes | yes |
 | <a href="https://www.gamerpower.com/api-read" target="_blank">GamerPower</a> | Game Giveaways Tracker | none | Yes | yes |
 | <a href="https://gdbrowser.com/api" target="_blank">GDBrowser</a> | Easy way to use the Geometry Dash Servers | none | Yes | unknown |
 | <a href="https://github.com/sameerkumar18/geek-joke-api" target="_blank">Geek-Jokes</a> | Fetch a random geeky/programming related joke for use in all sorts of applications | none | Yes | yes |
