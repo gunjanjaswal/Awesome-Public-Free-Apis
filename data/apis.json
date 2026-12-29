@@ -7003,6 +7003,18 @@
           "last_checked": "2025-09-08T16:47:43.522261"
         },
         {
+          "name": "Gameprijs",
+          "description": "Dutch prices of games, consoles and prepaid cards in EUR, with checkout fees included",
+          "url": "https://gameprijs.nl/developers",
+          "category": "Games & Comics",
+          "auth": "none",
+          "https": true,
+          "cors": "yes",
+          "popularity": 1,
+          "status": "active",
+          "last_checked": "2026-12-29T12:51:00Z"
+        },
+        {
           "name": "GamerPower",
           "description": "Game Giveaways Tracker",
           "url": "https://www.gamerpower.com/api-read",
