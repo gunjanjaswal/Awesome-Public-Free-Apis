@@ -728,7 +728,7 @@ APIs for geocoding related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="government"></a>
-### 🏛️ Government ![83 APIs](https://img.shields.io/badge/83-APIs-brightgreen)
+### 🏛️ Government ![84 APIs](https://img.shields.io/badge/84-APIs-brightgreen)
 APIs for government related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -766,6 +766,7 @@ APIs for government related services
 | <a href="http://iinei.inei.gob.pe/microdatos/" target="_blank">INEI</a> | Peruvian Statistical Government Open Data | none | No | unknown |
 | <a href="https://interpol.api.bund.dev/" target="_blank">Interpol Red Notices</a> | Access and search Interpol Red Notices | none | Yes | unknown |
 | <a href="https://data.ibb.gov.tr" target="_blank">Istanbul (İBB) Open Data</a> | Data sets from the İstanbul Metropolitan Municipality (İBB) | none | Yes | unknown |
+| <a href="https://maldives7700-commits.github.io/" target="_blank">Korea Public Events</a> | Daily-updated list and keyless JSON API of Korean public institution giveaway events, deadlines and guides | none | Yes | yes |
 | <a href="https://www.nps.gov/subjects/developer/" target="_blank">National Park Service, US</a> | Data from the US National Park Service | `apiKey` | Yes | yes |
 | <a href="https://www.data.act.gov.au/" target="_blank">Open Government, ACT</a> | Australian Capital Territory Open Data | none | Yes | unknown |
 | <a href="https://datos.gob.ar/" target="_blank">Open Government, Argentina</a> | Argentina Government Open Data | none | Yes | unknown |

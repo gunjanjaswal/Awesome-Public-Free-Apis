@@ -9127,6 +9127,17 @@
           "last_checked": "2025-09-08T16:47:43.524518"
         },
         {
+          "name": "Korea Public Events",
+          "description": "Daily-updated list and keyless JSON API of Korean public institution giveaway events, deadlines and guides",
+          "url": "https://maldives7700-commits.github.io/",
+          "category": "Government",
+          "auth": "none",
+          "https": true,
+          "cors": "yes",
+          "popularity": 50,
+          "status": "active"
+        },
+        {
           "name": "National Park Service, US",
           "description": "Data from the US National Park Service",
           "url": "https://www.nps.gov/subjects/developer/",
