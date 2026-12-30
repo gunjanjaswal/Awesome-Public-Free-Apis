@@ -4821,7 +4821,7 @@
           "description": "DEX pools, token prices and OHLCV across 30+ chains",
           "url": "https://docs.dexpaprika.com/introduction",
           "category": "Cryptocurrency",
-          "auth": "none",
+          "auth": "`apiKey`",
           "https": true,
           "cors": "no",
           "popularity": 75,

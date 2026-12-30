@@ -172,7 +172,7 @@ APIs for cloud storage related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="cryptocurrency"></a>
-### 💰 Cryptocurrency ![58 APIs](https://img.shields.io/badge/58-APIs-brightgreen)
+### 💰 Cryptocurrency ![59 APIs](https://img.shields.io/badge/59-APIs-brightgreen)
 APIs for cryptocurrency related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -209,7 +209,7 @@ APIs for cryptocurrency related services
 | <a href="https://docs.cryptapi.io/" target="_blank">CryptAPI</a> | Cryptocurrency Payment Processor | none | Yes | unknown |
 | <a href="https://www.cryptingup.com/apidoc/#introduction" target="_blank">CryptingUp</a> | Cryptocurrency data | none | Yes | unknown |
 | <a href="https://www.cryptocompare.com/api#" target="_blank">CryptoCompare</a> | Cryptocurrencies Comparison | none | Yes | unknown |
-| <a href="https://docs.dexpaprika.com/introduction" target="_blank">DexPaprika</a> | DEX pools, token prices and OHLCV across 30+ chains | none | Yes | no |
+| <a href="https://docs.dexpaprika.com/introduction" target="_blank">DexPaprika</a> | DEX pools, token prices and OHLCV across 30+ chains | `apiKey` | Yes | no |
 | <a href="https://docs.dydx.exchange/" target="_blank">dYdX</a> | Decentralized cryptocurrency exchange | `apiKey` | Yes | unknown |
 | <a href="https://github.com/EverexIO/Ethplorer/wiki/Ethplorer-API" target="_blank">Ethplorer</a> | Ethereum tokens, balances, addresses, history of transactions, contracts, and custom structures | `apiKey` | Yes | unknown |
 | <a href="https://documenter.getpostman.com/view/10287440/SzYXWKPi" target="_blank">EXMO</a> | Cryptocurrencies exchange based in UK | `apiKey` | Yes | unknown |
