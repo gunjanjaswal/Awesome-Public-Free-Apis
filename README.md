@@ -1516,7 +1516,7 @@ APIs for url shorteners related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="video"></a>
-### 🎥 Video ![36 APIs](https://img.shields.io/badge/36-APIs-brightgreen)
+### 🎥 Video ![37 APIs](https://img.shields.io/badge/37-APIs-brightgreen)
 APIs for video related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -1538,6 +1538,7 @@ APIs for video related services
 | <a href="http://www.omdbapi.com/" target="_blank">Open Movie Database</a> | Movie information | `apiKey` | Yes | unknown |
 | <a href="https://owen-wilson-wow-api.onrender.com/" target="_blank">Owen Wilson Wow</a> | API for actor Owen Wilson's "wow" exclamations in movies | none | Yes | yes |
 | <a href="https://github.com/jamesseanwright/ron-swanson-quotes#ron-swanson-quotes-api" target="_blank">Ron Swanson Quotes</a> | Television | none | Yes | unknown |
+| <a href="https://www.shortsmonkey.com/en/docs/api-reference" target="_blank">ShortsMonkey</a> | Search YouTube outliers and trending videos (10 data calls per account per day) | `apiKey` | Yes | unknown |
 | <a href="https://simkl.docs.apiary.io" target="_blank">Simkl</a> | Movie, TV and Anime data | `apiKey` | Yes | unknown |
 | <a href="http://stapi.co" target="_blank">STAPI</a> | Information on all things Star Trek | none | No | no |
 | <a href="https://github.com/shadowoff09/strangerthings-quotes" target="_blank">Stranger Things Quotes</a> | Returns Stranger Things quotes | none | Yes | unknown |

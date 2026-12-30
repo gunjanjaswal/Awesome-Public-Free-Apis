@@ -15520,6 +15520,17 @@
           "last_checked": "2025-09-08T16:47:43.532446"
         },
         {
+          "name": "ShortsMonkey",
+          "description": "Search YouTube outliers and trending videos (10 data calls per account per day)",
+          "url": "https://www.shortsmonkey.com/en/docs/api-reference",
+          "category": "Video",
+          "auth": "`apiKey`",
+          "https": true,
+          "cors": "unknown",
+          "popularity": 75,
+          "status": "active"
+        },
+        {
           "name": "Simkl",
           "description": "Movie, TV and Anime data",
           "url": "https://simkl.docs.apiary.io",
