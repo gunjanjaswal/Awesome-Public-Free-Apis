@@ -4817,6 +4817,17 @@
           "last_checked": "2025-09-08T16:47:43.517325"
         },
         {
+          "name": "DexPaprika",
+          "description": "DEX pools, token prices and OHLCV across 30+ chains",
+          "url": "https://docs.dexpaprika.com/introduction",
+          "category": "Cryptocurrency",
+          "auth": "`apiKey`",
+          "https": true,
+          "cors": "no",
+          "popularity": 75,
+          "status": "active"
+        },
+        {
           "name": "dYdX",
           "description": "Decentralized cryptocurrency exchange",
           "url": "https://docs.dydx.exchange/",
