@@ -9748,6 +9748,17 @@
           "popularity": 85,
           "status": "active",
           "last_checked": "2025-09-08T16:47:43.525232"
+        },
+        {
+          "name": "VelocityBids Public Bid Benchmarks",
+          "description": "US public bid response counts and quoted unit price ranges in two static JSON files",
+          "url": "https://github.com/deep-velocity/public-bid-benchmarks/blob/main/openapi.yaml",
+          "category": "Government",
+          "auth": "none",
+          "https": true,
+          "cors": "yes",
+          "popularity": 75,
+          "status": "active"
         }
       ]
     },
