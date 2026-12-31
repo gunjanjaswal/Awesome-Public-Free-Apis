@@ -730,7 +730,7 @@ APIs for geocoding related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="government"></a>
-### 🏛️ Government ![83 APIs](https://img.shields.io/badge/83-APIs-brightgreen)
+### 🏛️ Government ![84 APIs](https://img.shields.io/badge/84-APIs-brightgreen)
 APIs for government related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -818,6 +818,7 @@ APIs for government related services
 | <a href="https://developer.company-information.service.gov.uk/" target="_blank">UK Companies House</a> | UK Companies House Data from the UK government | `OAuth` | Yes | unknown |
 | <a href="https://uselection.togatech.org/api/" target="_blank">US Presidential Election Data by TogaTech</a> | Basic candidate data and live electoral vote counts for top two parties in US presidential election | none | Yes | no |
 | <a href="https://api.usaspending.gov/" target="_blank">USAspending.gov</a> | US federal spending data | none | Yes | unknown |
+| <a href="https://github.com/deep-velocity/public-bid-benchmarks/blob/main/openapi.yaml" target="_blank">VelocityBids Public Bid Benchmarks</a> | US public bid response counts and quoted unit price ranges in two static JSON files | none | Yes | yes |
 
 
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
