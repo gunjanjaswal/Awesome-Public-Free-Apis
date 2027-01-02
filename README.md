@@ -449,7 +449,7 @@ APIs for environment related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="finance"></a>
-### 💵 Finance ![47 APIs](https://img.shields.io/badge/47-APIs-brightgreen)
+### 💵 Finance ![48 APIs](https://img.shields.io/badge/48-APIs-brightgreen)
 APIs for finance related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
@@ -466,6 +466,7 @@ APIs for finance related services
 | <a href="https://binlist.net/" target="_blank">Binlist</a> | Public access to a database of IIN/BIN information | none | Yes | unknown |
 | <a href="https://boleto.cloud/" target="_blank">Boleto.Cloud</a> | A api to generate boletos in Brazil | `apiKey` | Yes | unknown |
 | <a href="https://sandbox.developerhub.citi.com/api-catalog-list" target="_blank">Citi</a> | All Citigroup account and statement data APIs | `apiKey` | Yes | unknown |
+| <a href="https://deedarc.com/rest-api/" target="_blank">DeedArc REST API</a> | UK bridging-finance quotes, contact lookup and scenario calculations | none | Yes | no |
 | <a href="https://www.econdb.com/api/" target="_blank">Econdb</a> | Global macroeconomic data | none | Yes | yes |
 | <a href="https://fiscaldata.treasury.gov/api-documentation/" target="_blank">Fed Treasury</a> | U.S. Department of the Treasury Data | none | Yes | unknown |
 | <a href="https://feel.cash/agents#agents-api" target="_blank">Feel.cash Tokenized Stocks</a> | Compare indicative tokenized stock buy and sell quotes by issuer, network and order size, with per-share prices before fees and timestamps | none | Yes | yes |

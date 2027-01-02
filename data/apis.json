@@ -5984,6 +5984,17 @@
           "last_checked": "2025-09-08T16:47:43.521100"
         },
         {
+          "name": "DeedArc REST API",
+          "description": "UK bridging-finance quotes, contact lookup and scenario calculations",
+          "url": "https://deedarc.com/rest-api/",
+          "category": "Finance",
+          "auth": "none",
+          "https": true,
+          "cors": "no",
+          "popularity": 0,
+          "status": "active"
+        },
+        {
           "name": "Econdb",
           "description": "Global macroeconomic data",
           "url": "https://www.econdb.com/api/",
@@ -16128,7 +16139,7 @@
     }
   ],
   "metadata": {
-    "total_apis": 1323,
-    "last_updated": "2025-09-08T16:47:43.714978"
+    "total_apis": 1327,
+    "last_updated": "2027-01-01T08:19:32Z"
   }
 }
