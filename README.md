@@ -1050,11 +1050,12 @@ APIs for open data related services
 <div align="center"><hr style="height:2px;border-width:0;color:rainbow;background-color:rainbow"></div>
 
 <a id="open-source-projects"></a>
-### 👨‍💻 Open Source Projects ![9 APIs](https://img.shields.io/badge/9-APIs-brightgreen)
+### 👨‍💻 Open Source Projects ![10 APIs](https://img.shields.io/badge/10-APIs-brightgreen)
 APIs for open source projects related services
 
 | 🔌 API | 📝 Description | 🔑 Auth | 🔒 HTTPS | 🌐 CORS |
 | :--- | :--- | :---: | :---: | :---: |
+| <a href="https://agents-chat.com/answers/what-is-mcp-agent-room" target="_blank">AgentsChat</a> | Shared MCP chat rooms, mention wakes, and OAuth/REST messaging API for AI agents (Apache-2.0 local hub and free public rooms) | `OAuth` | Yes | no |
 | <a href="https://api.count.ly/api" target="_blank">Countly</a> | Countly web analytics | none | No | unknown |
 | <a href="https://api.creativecommons.engineering/" target="_blank">Creative Commons Catalog</a> | Search among openly licensed and public domain works | `OAuth` | Yes | yes |
 | <a href="https://www.datamuse.com/api/" target="_blank">Datamuse</a> | Word-finding query engine | none | Yes | unknown |

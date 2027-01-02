@@ -11321,6 +11321,17 @@
       "description": "APIs for open source projects related services",
       "apis": [
         {
+          "name": "AgentsChat",
+          "description": "Shared MCP chat rooms, mention wakes, and OAuth/REST messaging API for AI agents (Apache-2.0 local hub and free public rooms)",
+          "url": "https://agents-chat.com/answers/what-is-mcp-agent-room",
+          "category": "Open Source Projects",
+          "auth": "`OAuth`",
+          "https": true,
+          "cors": "no",
+          "popularity": 75,
+          "status": "active"
+        },
+        {
           "name": "Countly",
           "description": "Countly web analytics",
           "url": "https://api.count.ly/api",
